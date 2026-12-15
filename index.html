@@ -92,16 +92,16 @@ box-shadow:14px 18px 28px rgba(90,110,160,.35),inset -8px -10px 18px rgba(0,0,0,
 </div></div></div>
 
 <script>
-const H="75aec96ee084274bdeb2970daef3910e049b4800ed2f45448af7fc10b779681d";
+const H="15e5f1bb94927411f9bccddf106d3abc07c97437c9d02c32182dad447edcbd10";
 const $=id=>document.getElementById(id);
 function show(){$("login").classList.add("hidden");$("app").classList.remove("hidden");
 $("date").textContent=new Date().toLocaleDateString("en-IN",{weekday:"long",day:"numeric",month:"long",year:"numeric"});}
-if(sessionStorage.getItem("hub2")==="1")show();
+if(sessionStorage.getItem("hub3")==="1")show();
 async function tryPw(){
  const v=$("uid").value.trim().toLowerCase()+":"+$("pw").value.trim();
  const buf=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(v));
  const hex=[...new Uint8Array(buf)].map(b=>b.toString(16).padStart(2,"0")).join("");
- if(hex===H){sessionStorage.setItem("hub2","1");show();}else{$("err").textContent="Wrong ID or password";}
+ if(hex===H){sessionStorage.setItem("hub3","1");show();}else{$("err").textContent="Wrong ID or password";}
 }
 $("go").onclick=tryPw;
 $("pw").addEventListener("keydown",e=>{if(e.key==="Enter")tryPw();});
