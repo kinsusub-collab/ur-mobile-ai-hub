@@ -1,0 +1,56 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UR Mobile — AI Hub</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#fff;color:#111}
+header{background:#111;color:#fff;padding:22px 18px 18px}header h1{margin:0;font-size:30px;letter-spacing:.5px}header p{margin:4px 0 0;font-size:17px;color:#ccc}
+main{max-width:640px;margin:0 auto;padding:8px 18px 40px}
+h2{font-size:15px;letter-spacing:2px;color:#666;margin:28px 0 6px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:16px 2px;border-bottom:2px solid #111}
+.row b{font-size:21px}.row .num{font-size:21px;font-weight:700;margin-left:10px}
+.tag{font-size:15px;font-weight:700;white-space:nowrap;padding:7px 12px;border:2px solid #111}
+.on{background:#111;color:#fff}.wait{background:#fff;color:#111}
+#login{max-width:420px;margin:12vh auto;padding:0 22px}#login h1{font-size:34px;margin:0 0 6px}#login p{font-size:18px;color:#555}
+input{width:100%;font-size:22px;padding:15px;border:2px solid #111;margin:14px 0}
+button{width:100%;font-size:21px;font-weight:700;padding:16px;background:#111;color:#fff;border:0}
+button:active{opacity:.75}#err{color:#b00020;font-size:17px;min-height:24px}
+.hidden{display:none}
+</style></head><body>
+<div id="login"><h1>UR MOBILE</h1><p>AI Hub</p>
+<input id="pw" type="password" autocomplete="current-password" placeholder="Password">
+<div id="err"></div><button id="go">Open</button></div>
+
+<div id="app" class="hidden">
+<header><h1>UR MOBILE</h1><p id="date"></p></header>
+<main>
+<h2>REPORT</h2>
+<div class="row"><b>Instagram</b><div class="tag wait">NOT CONNECTED</div></div>
+<div class="row"><b>Google Review</b><div class="tag wait">PENDING</div></div>
+<div class="row"><b>Ads</b><div class="tag wait">NOT CONNECTED</div></div>
+
+<h2>CUSTOMER</h2>
+<div class="row"><b>WhatsApp</b><div class="tag on">LIVE</div></div>
+<div class="row"><b>SMS</b><div class="tag on">LIVE</div></div>
+<div class="row"><b>Calling — Zara</b><div class="tag wait">PENDING</div></div>
+<div class="row"><b>Chat Dashboard</b><div class="tag wait">PENDING</div></div>
+
+<h2>MARKETING</h2>
+<div class="row"><b>Coins</b><div class="tag wait">PENDING</div></div>
+<div class="row"><b>Graphic / Pamphlet</b><div class="tag wait">PENDING</div></div>
+<div class="row"><b>Script</b><div class="tag wait">PENDING</div></div>
+<div class="row"><div><b>Training Videos</b><span class="num">88</span></div><div class="tag on">LIVE</div></div>
+</main></div>
+<script>
+const H="113163b429bd1114f34b133d8347719eea97c8a5c3827d3b5967408305e7488a";
+const $=id=>document.getElementById(id);
+function show(){$("login").classList.add("hidden");$("app").classList.remove("hidden");
+$("date").textContent=new Date().toLocaleDateString("en-IN",{weekday:"long",day:"numeric",month:"long",year:"numeric"});}
+if(sessionStorage.getItem("hub")==="1")show();
+async function tryPw(){
+ const v=$("pw").value.trim();
+ const buf=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(v));
+ const hex=[...new Uint8Array(buf)].map(b=>b.toString(16).padStart(2,"0")).join("");
+ if(hex===H){sessionStorage.setItem("hub","1");show();}else{$("err").textContent="Wrong password";}
+}
+$("go").onclick=tryPw;
+$("pw").addEventListener("keydown",e=>{if(e.key==="Enter")tryPw();});
+</script></body></html>
