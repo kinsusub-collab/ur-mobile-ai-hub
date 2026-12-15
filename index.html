@@ -1,44 +1,94 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>UR Mobile — AI Hub</title>
+<meta name="theme-color" content="#16130e">
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#fff;color:#111}
-header{background:#111;color:#fff;padding:22px 18px 18px}header h1{margin:0;font-size:30px;letter-spacing:.5px}header p{margin:4px 0 0;font-size:17px;color:#ccc}
-main{max-width:640px;margin:0 auto;padding:8px 18px 40px}
-h2{font-size:15px;letter-spacing:2px;color:#666;margin:28px 0 6px}
-.row{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:16px 2px;border-bottom:2px solid #111}
-.row b{font-size:21px}.row .num{font-size:21px;font-weight:700;margin-left:10px}
-.tag{font-size:15px;font-weight:700;white-space:nowrap;padding:7px 12px;border:2px solid #111}
-.on{background:#111;color:#fff}.wait{background:#fff;color:#111}
-#login{max-width:420px;margin:12vh auto;padding:0 22px}#login h1{font-size:34px;margin:0 0 6px}#login p{font-size:18px;color:#555}
-input{width:100%;font-size:22px;padding:15px;border:2px solid #111;margin:14px 0}
-button{width:100%;font-size:21px;font-weight:700;padding:16px;background:#111;color:#fff;border:0}
-button:active{opacity:.75}#err{color:#b00020;font-size:17px;min-height:24px}
+*{box-sizing:border-box;margin:0}
+:root{--paper:#f6f1e7;--ink:#16130e;--mut:#7a7263;--line:#d8cfbc;--live:#17603a;--wait:#9a6206;--off:#8a8378}
+body{background:var(--paper);color:var(--ink);font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:720px;margin:0 auto;padding:0 22px calc(44px + env(safe-area-inset-bottom))}
+.serif{font-family:Georgia,"Times New Roman",serif}
+/* masthead */
+.mast{padding:34px 0 18px;border-bottom:4px solid var(--ink)}
+.mast .top{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.mast h1{font-family:Georgia,"Times New Roman",serif;font-size:44px;line-height:1;font-weight:700;letter-spacing:.5px}
+.mast .hub{font-size:13px;font-weight:700;letter-spacing:4px}
+.mast .date{margin-top:10px;font-size:15px;color:var(--mut)}
+/* summary band */
+.band{background:var(--ink);color:var(--paper);margin:22px 0 6px;padding:26px 24px 24px;display:flex;justify-content:space-between;align-items:flex-end;gap:20px}
+.band .big{font-family:Georgia,"Times New Roman",serif;font-size:76px;line-height:.95;font-weight:700}
+.band .big small{font-size:34px;color:#b8ae97}
+.band .lab{margin-top:8px;font-size:12px;font-weight:700;letter-spacing:3px;color:#cfc5ab}
+.band .side{text-align:right}
+.band .side .n{font-family:Georgia,"Times New Roman",serif;font-size:44px;line-height:1;font-weight:700}
+.band .side .lab{margin-top:6px}
+/* sections */
+.sec{margin-top:34px}
+.sec-h{display:flex;align-items:baseline;gap:12px;border-bottom:2px solid var(--ink);padding-bottom:8px}
+.sec-h .no{font-family:Georgia,"Times New Roman",serif;font-size:17px;font-style:italic;color:var(--mut)}
+.sec-h h2{font-size:14px;font-weight:800;letter-spacing:3.5px}
+.sec-h .cnt{margin-left:auto;font-size:14px;color:var(--mut);font-variant-numeric:tabular-nums}
+.row{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:17px 2px;border-bottom:1px solid var(--line)}
+.row .name{font-size:20px;font-weight:600;letter-spacing:.1px}
+.row .name .num{font-family:Georgia,"Times New Roman",serif;font-size:24px;font-weight:700;margin-left:12px}
+.st{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:800;letter-spacing:2px;white-space:nowrap}
+.st i{width:9px;height:9px;border-radius:50%;flex:none}
+.live{color:var(--live)}.live i{background:var(--live)}
+.wait{color:var(--wait)}.wait i{background:var(--wait)}
+.off{color:var(--off)}.off i{background:transparent;border:2px solid var(--off);width:6px;height:6px}
+/* login */
+#login{max-width:440px;margin:0 auto;padding:16vh 24px 40px}
+#login .mast{border-bottom:4px solid var(--ink)}
+#login input{width:100%;font-size:20px;padding:16px 2px;margin:26px 0 6px;background:transparent;border:0;border-bottom:2px solid var(--ink);border-radius:0;outline:none;color:var(--ink)}
+#login input::placeholder{color:var(--mut)}
+#login button{width:100%;font-size:17px;font-weight:800;letter-spacing:2.5px;padding:18px;margin-top:20px;background:var(--ink);color:var(--paper);border:0;border-radius:2px;cursor:pointer}
+#login button:active{opacity:.78}
+#err{color:#a11d1d;font-size:15px;min-height:22px;margin-top:10px}
 .hidden{display:none}
+@media(max-width:480px){.mast h1{font-size:36px}.band .big{font-size:62px}.band .side .n{font-size:36px}.row .name{font-size:18px}}
 </style></head><body>
-<div id="login"><h1>UR MOBILE</h1><p>AI Hub</p>
-<input id="pw" type="password" autocomplete="current-password" placeholder="Password">
-<div id="err"></div><button id="go">Open</button></div>
 
-<div id="app" class="hidden">
-<header><h1>UR MOBILE</h1><p id="date"></p></header>
-<main>
-<h2>REPORT</h2>
-<div class="row"><b>Instagram</b><div class="tag wait">NOT CONNECTED</div></div>
-<div class="row"><b>Google Review</b><div class="tag wait">PENDING</div></div>
-<div class="row"><b>Ads</b><div class="tag wait">NOT CONNECTED</div></div>
+<div id="login">
+  <div class="mast"><div class="top"><h1>UR&nbsp;MOBILE</h1><div class="hub">AI&nbsp;HUB</div></div></div>
+  <input id="pw" type="password" autocomplete="current-password" placeholder="Password">
+  <div id="err"></div>
+  <button id="go">OPEN</button>
+</div>
 
-<h2>CUSTOMER</h2>
-<div class="row"><b>WhatsApp</b><div class="tag on">LIVE</div></div>
-<div class="row"><b>SMS</b><div class="tag on">LIVE</div></div>
-<div class="row"><b>Calling — Zara</b><div class="tag wait">PENDING</div></div>
-<div class="row"><b>Chat Dashboard</b><div class="tag wait">PENDING</div></div>
+<div id="app" class="hidden"><div class="wrap">
+  <div class="mast">
+    <div class="top"><h1>UR&nbsp;MOBILE</h1><div class="hub">AI&nbsp;HUB</div></div>
+    <div class="date" id="date"></div>
+  </div>
 
-<h2>MARKETING</h2>
-<div class="row"><b>Coins</b><div class="tag wait">PENDING</div></div>
-<div class="row"><b>Graphic / Pamphlet</b><div class="tag wait">PENDING</div></div>
-<div class="row"><b>Script</b><div class="tag wait">PENDING</div></div>
-<div class="row"><div><b>Training Videos</b><span class="num">88</span></div><div class="tag on">LIVE</div></div>
-</main></div>
+  <div class="band">
+    <div><div class="big">3<small>/11</small></div><div class="lab">LIVE</div></div>
+    <div class="side"><div class="n">88</div><div class="lab">TRAINING VIDEOS</div></div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-h"><span class="no">01</span><h2>REPORT</h2><span class="cnt">0/3</span></div>
+    <div class="row"><div class="name">Instagram</div><div class="st off"><i></i>NOT CONNECTED</div></div>
+    <div class="row"><div class="name">Google Review</div><div class="st wait"><i></i>PENDING</div></div>
+    <div class="row"><div class="name">Ads</div><div class="st off"><i></i>NOT CONNECTED</div></div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-h"><span class="no">02</span><h2>CUSTOMER</h2><span class="cnt">2/4</span></div>
+    <div class="row"><div class="name">WhatsApp</div><div class="st live"><i></i>LIVE</div></div>
+    <div class="row"><div class="name">SMS</div><div class="st live"><i></i>LIVE</div></div>
+    <div class="row"><div class="name">Calling — Zara</div><div class="st wait"><i></i>PENDING</div></div>
+    <div class="row"><div class="name">Chat Dashboard</div><div class="st wait"><i></i>PENDING</div></div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-h"><span class="no">03</span><h2>MARKETING</h2><span class="cnt">1/4</span></div>
+    <div class="row"><div class="name">Coins</div><div class="st wait"><i></i>PENDING</div></div>
+    <div class="row"><div class="name">Graphic / Pamphlet</div><div class="st wait"><i></i>PENDING</div></div>
+    <div class="row"><div class="name">Script</div><div class="st wait"><i></i>PENDING</div></div>
+    <div class="row"><div class="name">Training Videos<span class="num">88</span></div><div class="st live"><i></i>LIVE</div></div>
+  </div>
+</div></div>
+
 <script>
 const H="113163b429bd1114f34b133d8347719eea97c8a5c3827d3b5967408305e7488a";
 const $=id=>document.getElementById(id);
