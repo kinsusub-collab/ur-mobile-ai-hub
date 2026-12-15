@@ -1,93 +1,94 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>UR Mobile — AI Hub</title>
-<meta name="theme-color" content="#16130e">
+<title>UR Mobile — AI Hub</title><meta name="theme-color" content="#dbeafe">
 <style>
 *{box-sizing:border-box;margin:0}
-:root{--paper:#f6f1e7;--ink:#16130e;--mut:#7a7263;--line:#d8cfbc;--live:#17603a;--wait:#9a6206;--off:#8a8378}
-body{background:var(--paper);color:var(--ink);font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
-.wrap{max-width:720px;margin:0 auto;padding:0 22px calc(44px + env(safe-area-inset-bottom))}
-.serif{font-family:Georgia,"Times New Roman",serif}
-/* masthead */
-.mast{padding:34px 0 18px;border-bottom:4px solid var(--ink)}
-.mast .top{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
-.mast h1{font-family:Georgia,"Times New Roman",serif;font-size:44px;line-height:1;font-weight:700;letter-spacing:.5px}
-.mast .hub{font-size:13px;font-weight:700;letter-spacing:4px}
-.mast .date{margin-top:10px;font-size:15px;color:var(--mut)}
-/* summary band */
-.band{background:var(--ink);color:var(--paper);margin:22px 0 6px;padding:26px 24px 24px;display:flex;justify-content:space-between;align-items:flex-end;gap:20px}
-.band .big{font-family:Georgia,"Times New Roman",serif;font-size:76px;line-height:.95;font-weight:700}
-.band .big small{font-size:34px;color:#b8ae97}
-.band .lab{margin-top:8px;font-size:12px;font-weight:700;letter-spacing:3px;color:#cfc5ab}
-.band .side{text-align:right}
-.band .side .n{font-family:Georgia,"Times New Roman",serif;font-size:44px;line-height:1;font-weight:700}
-.band .side .lab{margin-top:6px}
-/* sections */
-.sec{margin-top:34px}
-.sec-h{display:flex;align-items:baseline;gap:12px;border-bottom:2px solid var(--ink);padding-bottom:8px}
-.sec-h .no{font-family:Georgia,"Times New Roman",serif;font-size:17px;font-style:italic;color:var(--mut)}
-.sec-h h2{font-size:14px;font-weight:800;letter-spacing:3.5px}
-.sec-h .cnt{margin-left:auto;font-size:14px;color:var(--mut);font-variant-numeric:tabular-nums}
-.row{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:17px 2px;border-bottom:1px solid var(--line)}
-.row .name{font-size:20px;font-weight:600;letter-spacing:.1px}
-.row .name .num{font-family:Georgia,"Times New Roman",serif;font-size:24px;font-weight:700;margin-left:12px}
-.st{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:800;letter-spacing:2px;white-space:nowrap}
-.st i{width:9px;height:9px;border-radius:50%;flex:none}
-.live{color:var(--live)}.live i{background:var(--live)}
-.wait{color:var(--wait)}.wait i{background:var(--wait)}
-.off{color:var(--off)}.off i{background:transparent;border:2px solid var(--off);width:6px;height:6px}
-/* login */
-#login{max-width:440px;margin:0 auto;padding:16vh 24px 40px}
-#login .mast{border-bottom:4px solid var(--ink)}
-#login input{width:100%;font-size:20px;padding:16px 2px;margin:26px 0 6px;background:transparent;border:0;border-bottom:2px solid var(--ink);border-radius:0;outline:none;color:var(--ink)}
-#login input::placeholder{color:var(--mut)}
-#login button{width:100%;font-size:17px;font-weight:800;letter-spacing:2.5px;padding:18px;margin-top:20px;background:var(--ink);color:var(--paper);border:0;border-radius:2px;cursor:pointer}
-#login button:active{opacity:.78}
-#err{color:#a11d1d;font-size:15px;min-height:22px;margin-top:10px}
+body{min-height:100vh;font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:#17202b;-webkit-font-smoothing:antialiased;
+background:linear-gradient(135deg,#fde8e0 0%,#f9dfe8 28%,#e3e8fb 62%,#cfe4f7 100%) fixed}
+.shell{max-width:860px;margin:0 auto;padding:26px 16px calc(36px + env(safe-area-inset-bottom))}
+.panel{background:rgba(255,255,255,.82);border-radius:34px;padding:26px 22px 24px;box-shadow:0 30px 60px rgba(90,110,160,.28),inset 0 1px 0 #fff;backdrop-filter:blur(8px)}
+.head{display:flex;align-items:center;gap:14px;padding:2px 4px 22px}
+.logo{width:52px;height:52px;border-radius:50%;background:#22c55e;display:grid;place-items:center;box-shadow:0 10px 20px rgba(34,197,94,.4);flex:none}
+.logo svg{width:27px;height:27px;fill:#fff}
+.head h1{font-size:32px;font-weight:800;letter-spacing:-.5px}
+.head .date{margin-left:auto;font-size:14px;color:#7c8798;font-weight:600;text-align:right}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:#fff;border-radius:26px;padding:20px 16px 18px;box-shadow:0 16px 32px rgba(100,120,170,.18),inset 0 1px 0 #fff;position:relative}
+.card.pink{background:linear-gradient(160deg,#fff1f4,#ffdfe9)}
+.card h2{font-size:19px;font-weight:700;letter-spacing:-.2px}
+.badge{position:absolute;top:16px;right:16px;min-width:30px;height:30px;padding:0 8px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:15px;font-weight:800}
+.orb{width:96px;height:96px;border-radius:50%;margin:22px auto 8px;display:grid;place-items:center;color:#fff;font-size:44px;font-weight:800;
+box-shadow:14px 18px 28px rgba(90,110,160,.35),inset -8px -10px 18px rgba(0,0,0,.14),inset 8px 10px 18px rgba(255,255,255,.35)}
+.blue{background:#3b9bf0}.green{background:#2fbf71}.red{background:#f4504c}
+.purple{background:#8b5cf6}.orange{background:#f59e0b}
+.lists{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
+.list{background:rgba(255,255,255,.92);border-radius:26px;padding:20px 16px 12px;box-shadow:0 16px 32px rgba(100,120,170,.16);position:relative}
+.list h2{font-size:19px;font-weight:700;padding-bottom:12px}
+.row{display:flex;align-items:center;gap:10px;padding:11px 0;border-top:1px solid #eef1f6}
+.ic{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;flex:none}
+.ic svg{width:16px;height:16px;fill:#fff}
+.row .name{font-size:15px;font-weight:600;line-height:1.25}
+.row .st{margin-left:auto;font-size:10px;font-weight:800;letter-spacing:.6px;white-space:nowrap}
+.live{color:#159a52}.wait{color:#d97706}.off{color:#e0443e}
+.row .num{font-weight:800}
+#login{max-width:420px;margin:0 auto;padding:14vh 16px 40px}
+#login .panel{text-align:left}
+#login input{width:100%;font-size:19px;padding:16px 18px;margin:8px 0 4px;border:2px solid #e3e9f4;border-radius:18px;outline:none;background:#fff}
+#login input:focus{border-color:#3b9bf0}
+#login button{width:100%;font-size:18px;font-weight:800;padding:17px;margin-top:16px;background:#22c55e;color:#fff;border:0;border-radius:18px;cursor:pointer;box-shadow:0 14px 26px rgba(34,197,94,.35)}
+#login button:active{opacity:.8}
+#err{color:#d92d20;font-size:15px;min-height:22px;margin-top:8px}
 .hidden{display:none}
-@media(max-width:480px){.mast h1{font-size:36px}.band .big{font-size:62px}.band .side .n{font-size:36px}.row .name{font-size:18px}}
+@media(max-width:640px){
+ .shell{padding:14px 10px 28px}.panel{border-radius:28px;padding:20px 14px 16px}
+ .head h1{font-size:25px}.head .date{display:none}.logo{width:44px;height:44px}
+ .cards{gap:10px}.card{border-radius:22px;padding:16px 8px 14px;text-align:center}
+ .card h2{font-size:15px}.badge{display:none}
+ .orb{width:72px;height:72px;font-size:34px;margin:16px auto 4px}
+ .lists{grid-template-columns:1fr;gap:12px;margin-top:12px}
+ .list{border-radius:22px}.row .name{font-size:16px}
+}
 </style></head><body>
 
-<div id="login">
-  <div class="mast"><div class="top"><h1>UR&nbsp;MOBILE</h1><div class="hub">AI&nbsp;HUB</div></div></div>
+<div id="login"><div class="panel">
+  <div class="head"><div class="logo"><svg viewBox="0 0 24 24"><path d="M12 3C6.5 3 2 6.9 2 11.7c0 2.7 1.4 5.1 3.7 6.6L5 22l4-2c.9.3 1.9.4 3 .4 5.5 0 10-3.9 10-8.7S17.5 3 12 3z"/></svg></div><h1>UR Mobile</h1></div>
   <input id="pw" type="password" autocomplete="current-password" placeholder="Password">
-  <div id="err"></div>
-  <button id="go">OPEN</button>
-</div>
-
-<div id="app" class="hidden"><div class="wrap">
-  <div class="mast">
-    <div class="top"><h1>UR&nbsp;MOBILE</h1><div class="hub">AI&nbsp;HUB</div></div>
-    <div class="date" id="date"></div>
-  </div>
-
-  <div class="band">
-    <div><div class="big">3<small>/11</small></div><div class="lab">LIVE</div></div>
-    <div class="side"><div class="n">88</div><div class="lab">TRAINING VIDEOS</div></div>
-  </div>
-
-  <div class="sec">
-    <div class="sec-h"><span class="no">01</span><h2>REPORT</h2><span class="cnt">0/3</span></div>
-    <div class="row"><div class="name">Instagram</div><div class="st off"><i></i>NOT CONNECTED</div></div>
-    <div class="row"><div class="name">Google Review</div><div class="st wait"><i></i>PENDING</div></div>
-    <div class="row"><div class="name">Ads</div><div class="st off"><i></i>NOT CONNECTED</div></div>
-  </div>
-
-  <div class="sec">
-    <div class="sec-h"><span class="no">02</span><h2>CUSTOMER</h2><span class="cnt">2/4</span></div>
-    <div class="row"><div class="name">WhatsApp</div><div class="st live"><i></i>LIVE</div></div>
-    <div class="row"><div class="name">SMS</div><div class="st live"><i></i>LIVE</div></div>
-    <div class="row"><div class="name">Calling — Zara</div><div class="st wait"><i></i>PENDING</div></div>
-    <div class="row"><div class="name">Chat Dashboard</div><div class="st wait"><i></i>PENDING</div></div>
-  </div>
-
-  <div class="sec">
-    <div class="sec-h"><span class="no">03</span><h2>MARKETING</h2><span class="cnt">1/4</span></div>
-    <div class="row"><div class="name">Coins</div><div class="st wait"><i></i>PENDING</div></div>
-    <div class="row"><div class="name">Graphic / Pamphlet</div><div class="st wait"><i></i>PENDING</div></div>
-    <div class="row"><div class="name">Script</div><div class="st wait"><i></i>PENDING</div></div>
-    <div class="row"><div class="name">Training Videos<span class="num">88</span></div><div class="st live"><i></i>LIVE</div></div>
-  </div>
+  <div id="err"></div><button id="go">Open</button>
 </div></div>
+
+<div id="app" class="hidden"><div class="shell"><div class="panel">
+  <div class="head">
+    <div class="logo"><svg viewBox="0 0 24 24"><path d="M12 3C6.5 3 2 6.9 2 11.7c0 2.7 1.4 5.1 3.7 6.6L5 22l4-2c.9.3 1.9.4 3 .4 5.5 0 10-3.9 10-8.7S17.5 3 12 3z"/></svg></div>
+    <h1>UR Mobile</h1><div class="date" id="date"></div>
+  </div>
+
+  <div class="cards">
+    <div class="card"><h2>Live</h2><div class="orb green">3</div></div>
+    <div class="card"><h2>Pending</h2><span class="badge purple">6</span><div class="orb blue">6</div></div>
+    <div class="card pink"><h2>Not Connected</h2><span class="badge orange">2</span><div class="orb red">2</div></div>
+  </div>
+
+  <div class="lists">
+    <div class="list"><h2>Report</h2>
+      <div class="row"><span class="ic" style="background:#e0443e"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 4a6 6 0 1 1 0 12 6 6 0 0 1 0-12zm5.5-1.2a1.3 1.3 0 1 0 0 2.6 1.3 1.3 0 0 0 0-2.6z"/></svg></span><span class="name">Instagram</span><span class="st off">NOT CONNECTED</span></div>
+      <div class="row"><span class="ic" style="background:#f59e0b"><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg></span><span class="name">Google Review</span><span class="st wait">PENDING</span></div>
+      <div class="row"><span class="ic" style="background:#3b9bf0"><svg viewBox="0 0 24 24"><path d="M3 11v3l4 1 2 5h2l-2-5 9 4V5L7 10H3z"/></svg></span><span class="name">Ads</span><span class="st off">NOT CONNECTED</span></div>
+    </div>
+
+    <div class="list"><h2>Customer</h2>
+      <div class="row"><span class="ic" style="background:#22c55e"><svg viewBox="0 0 24 24"><path d="M12 3C6.5 3 2 6.9 2 11.7c0 2.7 1.4 5.1 3.7 6.6L5 22l4-2c.9.3 1.9.4 3 .4 5.5 0 10-3.9 10-8.7S17.5 3 12 3z"/></svg></span><span class="name">WhatsApp</span><span class="st live">LIVE</span></div>
+      <div class="row"><span class="ic" style="background:#3b9bf0"><svg viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H9l-5 4V6a2 2 0 0 1 2-2z"/></svg></span><span class="name">SMS</span><span class="st live">LIVE</span></div>
+      <div class="row"><span class="ic" style="background:#8b5cf6"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.6 15.6 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.2 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.2.2 2.4.6 3.6a1 1 0 0 1-.3 1z"/></svg></span><span class="name">Calling — Zara</span><span class="st wait">PENDING</span></div>
+      <div class="row"><span class="ic" style="background:#f59e0b"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z"/></svg></span><span class="name">Chat Dashboard</span><span class="st wait">PENDING</span></div>
+    </div>
+
+    <div class="list"><h2>Marketing</h2>
+      <div class="row"><span class="ic" style="background:#f59e0b"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 5v2.1c1.7.3 3 1.4 3 3h-2c0-1-1-1.6-2-1.6s-2 .6-2 1.4c0 2.3 6 1.2 6 4.1 0 1.6-1.3 2.7-3 3V21h-2v-2.1c-1.7-.3-3-1.4-3-3h2c0 1 1 1.6 2 1.6s2-.6 2-1.4c0-2.3-6-1.2-6-4.1 0-1.6 1.3-2.7 3-3V7z"/></svg></span><span class="name">Coins</span><span class="st wait">PENDING</span></div>
+      <div class="row"><span class="ic" style="background:#e0443e"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4zM8 15l3-4 3 3 2-2 3 3v3H5z"/></svg></span><span class="name">Graphic / Pamphlet</span><span class="st wait">PENDING</span></div>
+      <div class="row"><span class="ic" style="background:#3b9bf0"><svg viewBox="0 0 24 24"><path d="M6 2h9l5 5v15H6zM9 12h8v2H9zm0 4h8v2H9z"/></svg></span><span class="name">Script</span><span class="st wait">PENDING</span></div>
+      <div class="row"><span class="ic" style="background:#22c55e"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4zM10 9l5 3-5 3z"/></svg></span><span class="name">Training Videos <span class="num">88</span></span><span class="st live">LIVE</span></div>
+    </div>
+  </div>
+</div></div></div>
 
 <script>
 const H="113163b429bd1114f34b133d8347719eea97c8a5c3827d3b5967408305e7488a";
