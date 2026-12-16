@@ -69,6 +69,25 @@ textarea.field{min-height:110px;resize:vertical}
  .lists{grid-template-columns:1fr;gap:12px;margin-top:12px}
  .list{border-radius:22px}.row .name{font-size:16px}
 }
+
+.sub{font-size:12px;color:#9fb3c8;font-weight:600;margin-top:12px}
+.rail{display:flex;gap:12px;overflow-x:auto;padding:4px 2px 10px;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.pcard{flex:0 0 132px;background:#fff;border-radius:20px;padding:10px;box-shadow:0 10px 22px rgba(100,120,170,.16);text-decoration:none;color:#17202b}
+.pcard img{width:100%;height:104px;object-fit:contain;border-radius:14px;background:#f6f8fc}
+.pcard .t{font-size:13px;font-weight:700;line-height:1.25;margin-top:8px;height:32px;overflow:hidden}
+.pcard .p{font-size:15px;font-weight:800;color:#159a52;margin-top:3px}
+.pcard .m{font-size:12px;color:#9aa7ba;text-decoration:line-through;font-weight:600}
+.pcard .s{font-size:11px;color:#7c8798;font-weight:700;margin-top:2px}
+.sec{margin-top:16px;background:rgba(255,255,255,.92);border-radius:26px;padding:18px 16px 8px;box-shadow:0 16px 32px rgba(100,120,170,.16)}
+.sec h2{font-size:19px;font-weight:700;padding-bottom:10px}
+.results{margin-top:8px}
+.res{display:flex;align-items:center;gap:10px;padding:9px 10px;border:2px solid #eef1f6;border-radius:16px;margin-top:8px;cursor:pointer;background:#fff}
+.res img{width:46px;height:46px;object-fit:contain;border-radius:10px;background:#f6f8fc}
+.res .t{font-size:15px;font-weight:700;line-height:1.25}
+.res .p{font-size:14px;font-weight:800;color:#159a52}
+.qr{display:block;width:220px;height:220px;margin:16px auto 4px;border-radius:20px;box-shadow:0 12px 26px rgba(100,120,170,.2)}
+select.field{appearance:none}
 </style></head><body>
 
 <div id="login"><div class="panel">
@@ -89,10 +108,9 @@ textarea.field{min-height:110px;resize:vertical}
     <div class="tgrid">
       <div><div class="v" id="tOrders">—</div><div class="k">Online Orders</div></div>
       <div><div class="v" id="tSale">—</div><div class="k">Online Sale</div></div>
-      <div><div class="v" id="tNotify">—</div><div class="k">App Notifications</div></div>
+      <div><div class="v" id="tShip">—</div><div class="k">Orders to Ship</div></div>
       <div><div class="v" id="tProducts">—</div><div class="k">Products Live</div></div>
-    </div>
-  </div>
+    </div><div class="sub" id="tSub"></div></div>
 
   <div class="cards">
     <div class="card"><h2>Live</h2><div class="orb green">6</div></div>
@@ -100,6 +118,7 @@ textarea.field{min-height:110px;resize:vertical}
     <div class="card pink"><h2>Not Connected</h2><div class="orb red">2</div></div>
   </div>
 
+  <div class="sec"><h2>New Products</h2><div class="rail" id="rail"></div></div>
   <div class="lists" id="lists"></div>
 </div>
 
@@ -125,30 +144,39 @@ const ICON={
 const ST={live:["LIVE","live"],wait:["PENDING","wait"],off:["NOT CONNECTED","off"]};
 const ITEMS=[
  {g:"Report",id:"instagram",name:"Instagram",icon:"insta",c:"#e0443e",st:"off",
-  rows:[["Account","@ur.mobilee"],["Followers","—"],["Reach","—"]],
-  btn:["Connect Instagram","https://agent.meta.ai/foa_ac_link/instagram"]},
- {g:"Report",id:"review",name:"Google Review",icon:"star",c:"#f59e0b",st:"live",
-  rows:[["Shop","UR Mobile, Bhilwara"],["Review Link","Ready"]],
-  btn:["Open Review Page",REVIEW],copy:REVIEW},
+  rows:[["Account","@ur.mobilee"],["Followers","Not Connected"],["Reach","Not Connected"]],
+  btns:[["Open Profile","https://www.instagram.com/ur.mobilee"],["Connect Instagram","https://agent.meta.ai/foa_ac_link/instagram"]]},
+ {g:"Report",id:"review",name:"Google Review",icon:"star",c:"#f59e0b",st:"live",tool:"review",
+  rows:[["Shop","UR Mobile, Bhilwara"]],
+  btns:[["Open Review Page",REVIEW],["Share on WhatsApp","https://wa.me/?text="+encodeURIComponent("UR Mobile, Bhilwara — apna review yahan dein: "+REVIEW)]]},
  {g:"Report",id:"ads",name:"Ads",icon:"mega",c:"#3b9bf0",st:"off",
-  rows:[["Meta Ads","Not Connected"],["Spend","—"],["Reach","—"]],
-  btn:["Connect Facebook Account","https://www.meta.com/help/accounts-center/589288436078759/"]},
+  rows:[["Meta Ads","Not Connected"],["Spend","Not Connected"],["Reach","Not Connected"]],
+  btns:[["Open Ads Manager","https://adsmanager.facebook.com/"],["Connect Facebook Account","https://www.meta.com/help/accounts-center/589288436078759/"]]},
  {g:"Customer",id:"whatsapp",name:"WhatsApp",icon:"chat",c:"#22c55e",st:"live",
-  rows:[["Number","+91 93582 66679"],["Repair Messages","ON"],["Stock Messages","ON"],["Templates","8 Active"]]},
+  rows:[["Number","+91 93582 66679"],["Repair Messages","ON"],["Stock Messages","ON"],
+        ["Templates","10 Active"],["Checked","15 Dec 2026"]],
+  btns:[["Open WhatsApp Manager","https://business.facebook.com/wa/manage/home/"]]},
  {g:"Customer",id:"sms",name:"SMS",icon:"sms",c:"#3b9bf0",st:"live",
-  rows:[["Sender","URMBLS"],["Repair SMS","ON"],["Stock SMS","ON"]]},
+  rows:[["Sender","URMBLS"],["Repair SMS","ON"],["Stock SMS","ON"],["Checked","13 Dec 2026"]],
+  btns:[["Open Fast2SMS","https://www.fast2sms.com/"]]},
  {g:"Customer",id:"calling",name:"Calling — Zara",icon:"phone",c:"#8b5cf6",st:"wait",
   rows:[["Voice","Zara — Ready"],["Number","+91 22 6985 1815"],["Server","Pending"]]},
  {g:"Customer",id:"chat",name:"Chat Dashboard",icon:"dash",c:"#f59e0b",st:"wait",
-  rows:[["WhatsApp","Live"],["Instagram","Not Connected"],["Facebook","Not Connected"]]},
+  rows:[["WhatsApp","Live"],["Instagram","Not Connected"],["Facebook","Not Connected"]],
+  btns:[["Open WhatsApp Inbox","https://business.facebook.com/latest/inbox/whatsapp"],
+        ["Open Instagram Inbox","https://www.instagram.com/direct/inbox/"]]},
  {g:"Marketing",id:"coins",name:"Coins",icon:"coin",c:"#f59e0b",st:"wait",
-  rows:[["Loyalty Coins","Pending"]]},
+  rows:[["Loyalty Coins","Pending"],["Needs","App Developer"]]},
  {g:"Marketing",id:"graphic",name:"Graphic / Pamphlet",icon:"img",c:"#e0443e",st:"live",tool:"poster"},
  {g:"Marketing",id:"script",name:"Script",icon:"doc",c:"#3b9bf0",st:"live",tool:"script"},
  {g:"Marketing",id:"videos",name:'Training Videos <span class="num" id="vcount">88</span>',icon:"play",c:"#22c55e",st:"live",
-  rows:[["Videos","88"],["Staff App","Live"]],
-  btn:["Open Training App","https://training-app-gamma-red.vercel.app"]},
+  rows:[["Videos",'<span id="vcount2">88</span>'],["Staff App","Live"]],
+  btns:[["Open Training App","https://training-app-gamma-red.vercel.app"]]},
 ];
+let DATA=null, SEL=null, PIMG=null;
+const inr=n=>"₹"+Number(n).toLocaleString("en-IN");
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
 function renderLists(){
  let html="",g="";
  for(const it of ITEMS){
@@ -158,76 +186,171 @@ function renderLists(){
  }
  $("lists").innerHTML=html+"</div>";
 }
+function searchBox(prefix){
+ return '<input class="field" id="'+prefix+'Search" placeholder="Search product — name likho" autocomplete="off">'+
+        '<div class="results" id="'+prefix+'Results"></div>';
+}
+function wireSearch(prefix,onPick){
+ const inp=$(prefix+"Search"),box=$(prefix+"Results");
+ inp.oninput=()=>{
+  const q=inp.value.trim().toLowerCase();
+  if(!q||!DATA){box.innerHTML="";return;}
+  const hits=DATA.products.filter(p=>p.title.toLowerCase().includes(q)).slice(0,6);
+  box.innerHTML=hits.length?hits.map((p,i)=>
+   '<div class="res" data-h="'+esc(p.handle)+'">'+(p.img?'<img src="'+esc(p.img)+'" alt="">':"")+
+   '<div><div class="t">'+esc(p.title)+'</div><div class="p">'+inr(p.price)+
+   (p.mrp?' <span class="m" style="text-decoration:line-through;color:#9aa7ba;font-size:13px">'+inr(p.mrp)+"</span>":"")+
+   '</div></div></div>').join("")
+   :'<div class="res"><div class="t">Naya product list me nahi — naam haath se likho</div></div>';
+  box.querySelectorAll(".res[data-h]").forEach(el=>el.onclick=()=>{
+   const p=DATA.products.find(x=>x.handle===el.dataset.h);
+   box.innerHTML="";inp.value=p.title;onPick(p);});
+ };
+}
 function openItem(id){
  const it=ITEMS.find(x=>x.id===id);if(!it)return;
+ SEL=null;PIMG=null;
  let h='<button class="back" onclick="goHome()">← Back</button>'+
   '<div class="dhead"><span class="ic" style="background:'+it.c+'">'+ICON[it.icon]+'</span><div><h1>'+
   it.name.replace(/<[^>]+>/g,"")+'</h1><div class="st '+ST[it.st][1]+'">'+ST[it.st][0]+"</div></div></div>";
  if(it.rows)h+='<div class="drows">'+it.rows.map(r=>'<div class="drow"><span class="k">'+r[0]+'</span><span class="v">'+r[1]+"</span></div>").join("")+"</div>";
- if(it.tool==="poster")h+=
+ if(it.tool==="review")h+='<img class="qr" alt="Review QR" src="https://api.qrserver.com/v1/create-qr-code/?size=440x440&margin=10&data='+encodeURIComponent(REVIEW)+'">'+
+  '<button class="btn ghost" onclick="copyVal(\''+REVIEW+'\',this)">Copy Link</button>';
+ if(it.tool==="poster")h+=searchBox("p")+
   '<input class="field" id="pName" placeholder="Product name">'+
   '<input class="field" id="pPrice" placeholder="Price — ₹" inputmode="numeric">'+
-  '<input class="field" id="pOffer" placeholder="Offer line">'+
+  '<input class="field" id="pMrp" placeholder="MRP — ₹ (optional)" inputmode="numeric">'+
+  '<input class="field" id="pOffer" placeholder="Offer line — optional">'+
+  '<label class="btn ghost" for="pPhoto">Upload Photo</label><input type="file" id="pPhoto" accept="image/*" class="hidden">'+
   '<canvas id="poster" width="1080" height="1080"></canvas>'+
-  '<button class="btn" onclick="dlPoster()">Download Poster</button>';
- if(it.tool==="script")h+=
+  '<button class="btn" onclick="dlPoster()">Download Poster</button>'+
+  '<button class="btn ghost" onclick="sharePoster(this)">Share Poster</button>';
+ if(it.tool==="script")h+=searchBox("s")+
   '<input class="field" id="sName" placeholder="Product name">'+
   '<input class="field" id="sPrice" placeholder="Price — ₹" inputmode="numeric">'+
   '<input class="field" id="sPoint" placeholder="Best point">'+
-  '<textarea class="field" id="sOut" readonly placeholder="Script"></textarea>'+
+  '<select class="field" id="sStyle"><option value="talk">Talking Product</option>'+
+  '<option value="promo">Promo Reel</option><option value="offer">Offer / Sale</option></select>'+
+  '<textarea class="field" id="sOut" readonly placeholder="Script" style="min-height:220px"></textarea>'+
   '<button class="btn" onclick="makeScript()">Make Script</button>'+
-  '<button class="btn ghost" onclick="copyText(\'sOut\',this)">Copy Script</button>';
- if(it.btn)h+='<a class="btn" href="'+it.btn[1]+'" target="_blank" rel="noopener">'+it.btn[0]+"</a>";
- if(it.copy)h+='<button class="btn ghost" onclick="copyVal(\''+it.copy+'\',this)">Copy Link</button>';
+  '<button class="btn ghost" onclick="copyText(\'sOut\',this)">Copy Script</button>'+
+  '<a class="btn ghost" id="sShare" target="_blank" rel="noopener">Share on WhatsApp</a>';
+ if(it.btns)h+=it.btns.map((b,i)=>'<a class="btn'+(i?" ghost":"")+'" href="'+b[1]+'" target="_blank" rel="noopener">'+b[0]+"</a>").join("");
  $("detail").innerHTML=h;$("home").classList.add("hidden");$("detail").classList.remove("hidden");
  window.scrollTo(0,0);location.hash="/"+id;
- if(it.tool==="poster"){["pName","pPrice","pOffer"].forEach(i=>$(i).oninput=drawPoster);drawPoster();}
+ if(DATA&&DATA.videos){const v=$("vcount2");if(v)v.textContent=DATA.videos;}
+ if(it.tool==="poster"){
+  ["pName","pPrice","pMrp","pOffer"].forEach(i=>$(i).oninput=drawPoster);
+  wireSearch("p",p=>{SEL=p;$("pName").value=p.title;$("pPrice").value=p.price;$("pMrp").value=p.mrp||"";
+   PIMG=null;if(p.img){const im=new Image();im.crossOrigin="anonymous";im.onload=()=>{PIMG=im;drawPoster();};im.src=p.img;}
+   drawPoster();});
+  $("pPhoto").onchange=e=>{const f=e.target.files[0];if(!f)return;
+   const im=new Image();im.onload=()=>{PIMG=im;drawPoster();};im.src=URL.createObjectURL(f);};
+  drawPoster();
+ }
+ if(it.tool==="script")wireSearch("s",p=>{SEL=p;$("sName").value=p.title;$("sPrice").value=p.price;});
 }
 function goHome(){$("detail").classList.add("hidden");$("home").classList.remove("hidden");location.hash="";window.scrollTo(0,0);}
 function copyVal(v,b){navigator.clipboard.writeText(v);b.textContent="Copied";}
 function copyText(id,b){navigator.clipboard.writeText($(id).value);b.textContent="Copied";}
+function wrap(x,text,cx,y,maxW,lh){
+ const words=text.split(" ");let line="";
+ for(const w of words){
+  if(x.measureText(line+" "+w).width>maxW&&line){x.fillText(line,cx,y);y+=lh;line=w;}
+  else line=line?line+" "+w:w;
+ }
+ x.fillText(line,cx,y);return y;
+}
 function drawPoster(){
- const c=$("poster"),x=c.getContext("2d");
- const name=$("pName").value||"Product Name",price=$("pPrice").value,offer=$("pOffer").value||"UR Mobile, Bhilwara";
+ const c=$("poster");if(!c)return;const x=c.getContext("2d");
+ const name=$("pName").value||"Product Name",price=$("pPrice").value.replace(/[^\d]/g,""),
+       mrp=$("pMrp").value.replace(/[^\d]/g,""),offer=$("pOffer").value;
  const gr=x.createLinearGradient(0,0,1080,1080);gr.addColorStop(0,"#fde8e0");gr.addColorStop(.55,"#e3e8fb");gr.addColorStop(1,"#cfe4f7");
  x.fillStyle=gr;x.fillRect(0,0,1080,1080);
- x.fillStyle="rgba(255,255,255,.9)";x.beginPath();x.roundRect(70,70,940,940,60);x.fill();
- x.fillStyle="#22c55e";x.beginPath();x.arc(540,250,74,0,7);x.fill();
- x.fillStyle="#fff";x.font="800 64px Arial";x.textAlign="center";x.fillText("UR",540,272);
- x.fillStyle="#17202b";x.font="800 54px Arial";x.fillText("UR Mobile",540,410);
- x.font="700 62px Arial";
- const words=name.split(" ");let line="",y=540;
- for(const w of words){if((line+" "+w).length>18){x.fillText(line,540,y);y+=76;line=w;}else line=line?line+" "+w:w;}
- x.fillText(line,540,y);
- if(price){x.fillStyle="#159a52";x.font="800 96px Arial";x.fillText("₹"+price.replace(/[^\d,]/g,""),540,y+140);}
- x.fillStyle="#7c8798";x.font="600 42px Arial";x.fillText(offer,540,940);
+ x.fillStyle="rgba(255,255,255,.94)";x.beginPath();x.roundRect(56,56,968,968,56);x.fill();
+ x.fillStyle="#22c55e";x.beginPath();x.arc(150,150,52,0,7);x.fill();
+ x.fillStyle="#fff";x.font="800 42px Arial";x.textAlign="center";x.fillText("UR",150,166);
+ x.fillStyle="#17202b";x.textAlign="left";x.font="800 48px Arial";x.fillText("UR Mobile",222,168);
+ x.textAlign="center";
+ let y=250;
+ if(PIMG){
+  const box=430,sc=Math.min(box/PIMG.width,box/PIMG.height);
+  x.drawImage(PIMG,540-PIMG.width*sc/2,y,PIMG.width*sc,PIMG.height*sc);y+=box+56;
+ }else y=430;
+ x.fillStyle="#17202b";x.font="800 58px Arial";
+ y=wrap(x,name,540,y,880,70)+86;
+ if(price){
+  x.fillStyle="#159a52";x.font="800 104px Arial";
+  const pt=inr(price);x.fillText(pt,540,y);
+  if(mrp&&+mrp>+price){
+   x.font="700 52px Arial";const mt=inr(mrp),tw=x.measureText(pt).width;
+   x.fillStyle="#9aa7ba";x.textAlign="left";x.fillText(mt,540+tw/2+24,y-6);
+   const mw=x.measureText(mt).width;x.strokeStyle="#9aa7ba";x.lineWidth=5;
+   x.beginPath();x.moveTo(540+tw/2+20,y-24);x.lineTo(540+tw/2+28+mw,y-24);x.stroke();x.textAlign="center";
+  }
+  y+=78;
+ }
+ if(offer){x.fillStyle="#d97706";x.font="800 46px Arial";y=wrap(x,offer,540,y,880,56)+64;}
+ x.fillStyle="#7c8798";x.font="600 38px Arial";
+ x.fillText("UR Mobile, Bhilwara · +91 83849 80112",540,962);
 }
 function dlPoster(){const a=document.createElement("a");a.download="ur-mobile-poster.png";a.href=$("poster").toDataURL("image/png");a.click();}
+async function sharePoster(b){
+ try{
+  const blob=await new Promise(r=>$("poster").toBlob(r,"image/png"));
+  const file=new File([blob],"ur-mobile-poster.png",{type:"image/png"});
+  if(navigator.canShare&&navigator.canShare({files:[file]}))await navigator.share({files:[file]});
+  else dlPoster();
+ }catch(e){dlPoster();}
+}
 function makeScript(){
- const n=$("sName").value||"Product",p=$("sPrice").value,pt=$("sPoint").value||"quality ekdum best hai";
- $("sOut").value=
- "Hook (0-2 sec): Ruko! "+n+" lene se pehle ye sun lo!\n\n"+
- n+": Main hoon "+n+". Meri sabse badi baat — "+pt+".\n\n"+
- "Customer: Aur price?\n"+
- n+": Sirf ₹"+(p||"—")+" — UR Mobile, Bhilwara par.\n\n"+
- "End: Comment me batao, chahiye ya nahi? Video save kar lo!";
+ const n=$("sName").value||"Product",p=$("sPrice").value.replace(/[^\d]/g,""),
+       pt=$("sPoint").value||"quality ekdum best hai",style=$("sStyle").value;
+ const price=p?inr(p):"—",link=SEL?"\nLink: https://urmobile.in/products/"+SEL.handle:"";
+ let s="";
+ if(style==="talk")s=
+  "HOOK (0-2 sec): Ruko! "+n+" lene se pehle meri baat sun lo!\n\n"+
+  n+": Main hoon "+n+". Meri sabse badi baat — "+pt+".\n"+
+  "Customer: Aur daam?\n"+
+  n+": Sirf "+price+" — UR Mobile, Bhilwara par. Itne me aisi quality kahin nahi milegi!\n\n"+
+  "END: Comment me batao, chahiye ya nahi? Video save kar lo!"+link;
+ else if(style==="promo")s=
+  "HOOK (0-2 sec): Bhilwara walo, ye dekh lo!\n\n"+
+  "Ye hai "+n+" — "+pt+".\n"+
+  "Daam sirf "+price+", sirf UR Mobile, Bhilwara par.\n"+
+  "Stock limited hai, jaldi aao ya online order karo.\n\n"+
+  "END: Video save karo, dost ko bhejo!"+link;
+ else s=
+  "HOOK (0-2 sec): Offer! Offer! Offer!\n\n"+
+  n+" ab sirf "+price+" me — "+pt+".\n"+
+  "UR Mobile, Bhilwara — aaj hi aao, offer kab khatam ho jaye pata nahi.\n\n"+
+  "END: Comment me 'OFFER' likho, hum message karenge!"+link;
+ $("sOut").value=s;
+ $("sShare").href="https://wa.me/?text="+encodeURIComponent(s);
 }
 async function loadToday(){
- const h=new Date().getHours();
- $("tNotify").textContent=[10,14,20].filter(t=>h>=t).length+" / 3";
  try{
-  const d=await (await fetch("data.json?t="+Date.now())).json();
-  $("tOrders").textContent=d.ordersToday;
-  $("tSale").textContent="₹"+Number(d.saleToday).toLocaleString("en-IN");
-  $("tProducts").textContent=Number(d.products).toLocaleString("en-IN");
-  $("upd").textContent="Updated "+d.updated;
-  const vc=$("vcount");if(vc&&d.videos)vc.textContent=d.videos;
- }catch(e){$("upd").textContent="";}
+  DATA=await (await fetch("data.json?t="+Date.now())).json();
+  $("tOrders").textContent=DATA.ordersToday;
+  $("tSale").textContent=inr(DATA.saleToday);
+  $("tProducts").textContent=Number(DATA.productsActive).toLocaleString("en-IN");
+  $("tShip").textContent=DATA.toShip;
+  const ageH=(Date.now()/1000-DATA.updatedTs)/3600;
+  $("upd").textContent=(ageH>8?"Old data · ":"")+"Updated "+DATA.updated;
+  $("tSub").textContent="Yesterday: "+DATA.ordersYesterday+" orders · "+inr(DATA.saleYesterday)+
+   "  |  App Notifications: 10 AM · 2 PM · 8 PM";
+  const vc=$("vcount");if(vc&&DATA.videos)vc.textContent=DATA.videos;
+  $("rail").innerHTML=(DATA.products||[]).slice(0,20).map(p=>
+   '<a class="pcard" href="https://urmobile.in/products/'+esc(p.handle)+'" target="_blank" rel="noopener">'+
+   (p.img?'<img loading="lazy" src="'+esc(p.img)+'" alt="">':"")+
+   '<div class="t">'+esc(p.title)+'</div><div class="p">'+inr(p.price)+
+   (p.mrp?' <span class="m">'+inr(p.mrp)+"</span>":"")+'</div>'+
+   '<div class="s">'+(p.stock>0?"Stock "+p.stock:"Out of Stock")+"</div></a>").join("");
+ }catch(e){$("upd").textContent="Data load nahi hua";}
 }
 function show(){$("login").classList.add("hidden");$("app").classList.remove("hidden");
  $("date").textContent=new Date().toLocaleDateString("en-IN",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
- renderLists();loadToday();
- const id=location.hash.replace("#/","");if(id)openItem(id);}
+ renderLists();loadToday().then(()=>{const id=location.hash.replace("#/","");if(id)openItem(id);});}
 if(sessionStorage.getItem("hub3")==="1")show();
 async function tryPw(){
  const v=$("uid").value.trim().toLowerCase()+":"+$("pw").value.trim();
