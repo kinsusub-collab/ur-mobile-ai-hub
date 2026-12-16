@@ -6,43 +6,65 @@ body{min-height:100vh;font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Aria
 background:linear-gradient(135deg,#fde8e0 0%,#f9dfe8 28%,#e3e8fb 62%,#cfe4f7 100%) fixed}
 .shell{max-width:860px;margin:0 auto;padding:26px 16px calc(36px + env(safe-area-inset-bottom))}
 .panel{background:rgba(255,255,255,.82);border-radius:34px;padding:26px 22px 24px;box-shadow:0 30px 60px rgba(90,110,160,.28),inset 0 1px 0 #fff;backdrop-filter:blur(8px)}
-.head{display:flex;align-items:center;gap:14px;padding:2px 4px 22px}
+.head{display:flex;align-items:center;gap:14px;padding:2px 4px 20px}
 .logo{width:52px;height:52px;border-radius:50%;background:#22c55e;display:grid;place-items:center;box-shadow:0 10px 20px rgba(34,197,94,.4);flex:none}
 .logo svg{width:27px;height:27px;fill:#fff}
 .head h1{font-size:32px;font-weight:800;letter-spacing:-.5px}
 .head .date{margin-left:auto;font-size:14px;color:#7c8798;font-weight:600;text-align:right}
+.today{background:#17202b;color:#fff;border-radius:26px;padding:18px 20px 16px;margin-bottom:16px;box-shadow:0 16px 32px rgba(23,32,43,.3)}
+.today h2{font-size:15px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;color:#9fb3c8}
+.today .upd{float:right;font-size:12px;color:#9fb3c8;font-weight:600;text-transform:none;letter-spacing:0}
+.tgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:12px}
+.tgrid .v{font-size:26px;font-weight:800}
+.tgrid .k{font-size:12px;color:#9fb3c8;font-weight:600;margin-top:2px}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .card{background:#fff;border-radius:26px;padding:20px 16px 18px;box-shadow:0 16px 32px rgba(100,120,170,.18),inset 0 1px 0 #fff;position:relative}
 .card.pink{background:linear-gradient(160deg,#fff1f4,#ffdfe9)}
 .card h2{font-size:19px;font-weight:700;letter-spacing:-.2px}
-.badge{position:absolute;top:16px;right:16px;min-width:30px;height:30px;padding:0 8px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:15px;font-weight:800}
 .orb{width:96px;height:96px;border-radius:50%;margin:22px auto 8px;display:grid;place-items:center;color:#fff;font-size:44px;font-weight:800;
 box-shadow:14px 18px 28px rgba(90,110,160,.35),inset -8px -10px 18px rgba(0,0,0,.14),inset 8px 10px 18px rgba(255,255,255,.35)}
 .blue{background:#3b9bf0}.green{background:#2fbf71}.red{background:#f4504c}
-.purple{background:#8b5cf6}.orange{background:#f59e0b}
 .lists{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
-.list{background:rgba(255,255,255,.92);border-radius:26px;padding:20px 16px 12px;box-shadow:0 16px 32px rgba(100,120,170,.16);position:relative}
+.list{background:rgba(255,255,255,.92);border-radius:26px;padding:20px 16px 12px;box-shadow:0 16px 32px rgba(100,120,170,.16)}
 .list h2{font-size:19px;font-weight:700;padding-bottom:12px}
-.row{display:flex;align-items:center;gap:10px;padding:11px 0;border-top:1px solid #eef1f6}
+.row{display:flex;align-items:center;gap:10px;padding:11px 0;border-top:1px solid #eef1f6;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.row:active{opacity:.6}
 .ic{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;flex:none}
 .ic svg{width:16px;height:16px;fill:#fff}
 .row .name{font-size:15px;font-weight:600;line-height:1.25}
 .row .st{margin-left:auto;font-size:10px;font-weight:800;letter-spacing:.6px;white-space:nowrap}
+.row .chev{color:#b6c0cf;font-weight:800}
 .live{color:#159a52}.wait{color:#d97706}.off{color:#e0443e}
-.row .num{font-weight:800}
+.num{font-weight:800}
 #login{max-width:420px;margin:0 auto;padding:14vh 16px 40px}
-#login .panel{text-align:left}
 #login input{width:100%;font-size:19px;padding:16px 18px;margin:8px 0 4px;border:2px solid #e3e9f4;border-radius:18px;outline:none;background:#fff}
 #login input:focus{border-color:#3b9bf0}
-#login button{width:100%;font-size:18px;font-weight:800;padding:17px;margin-top:16px;background:#22c55e;color:#fff;border:0;border-radius:18px;cursor:pointer;box-shadow:0 14px 26px rgba(34,197,94,.35)}
-#login button:active{opacity:.8}
+.btn{display:block;width:100%;text-align:center;text-decoration:none;font-size:17px;font-weight:800;padding:16px;margin-top:14px;background:#22c55e;color:#fff;border:0;border-radius:18px;cursor:pointer;box-shadow:0 14px 26px rgba(34,197,94,.35)}
+.btn:active{opacity:.8}
+.btn.ghost{background:#fff;color:#17202b;box-shadow:0 8px 18px rgba(100,120,170,.2)}
 #err{color:#d92d20;font-size:15px;min-height:22px;margin-top:8px}
 .hidden{display:none}
+.back{display:inline-block;background:#fff;border:0;border-radius:999px;padding:10px 18px;font-size:16px;font-weight:700;cursor:pointer;box-shadow:0 8px 18px rgba(100,120,170,.2);margin-bottom:16px}
+.dhead{display:flex;align-items:center;gap:14px}
+.dhead .ic{width:52px;height:52px;border-radius:16px}
+.dhead .ic svg{width:27px;height:27px}
+.dhead h1{font-size:28px;font-weight:800;letter-spacing:-.5px}
+.dhead .st{font-size:12px;font-weight:800;letter-spacing:.8px;margin-top:3px}
+.drows{margin-top:18px;background:rgba(255,255,255,.92);border-radius:26px;padding:8px 18px;box-shadow:0 16px 32px rgba(100,120,170,.16)}
+.drow{display:flex;justify-content:space-between;gap:14px;padding:13px 0;border-top:1px solid #eef1f6;font-size:16px}
+.drow:first-child{border-top:0}
+.drow .k{color:#7c8798;font-weight:600}
+.drow .v{font-weight:700;text-align:right}
+.field{width:100%;font-size:17px;padding:15px 16px;margin-top:12px;border:2px solid #e3e9f4;border-radius:16px;outline:none;background:#fff;font-family:inherit}
+.field:focus{border-color:#3b9bf0}
+textarea.field{min-height:110px;resize:vertical}
+#poster{width:100%;border-radius:22px;margin-top:14px;box-shadow:0 16px 32px rgba(100,120,170,.25)}
 @media(max-width:640px){
  .shell{padding:14px 10px 28px}.panel{border-radius:28px;padding:20px 14px 16px}
  .head h1{font-size:25px}.head .date{display:none}.logo{width:44px;height:44px}
+ .tgrid{grid-template-columns:repeat(2,1fr);gap:14px 10px}.tgrid .v{font-size:23px}
  .cards{gap:10px}.card{border-radius:22px;padding:16px 8px 14px;text-align:center}
- .card h2{font-size:15px}.badge{display:none}
+ .card h2{font-size:15px}
  .orb{width:72px;height:72px;font-size:34px;margin:16px auto 4px}
  .lists{grid-template-columns:1fr;gap:12px;margin-top:12px}
  .list{border-radius:22px}.row .name{font-size:16px}
@@ -53,49 +75,159 @@ box-shadow:14px 18px 28px rgba(90,110,160,.35),inset -8px -10px 18px rgba(0,0,0,
   <div class="head"><div class="logo"><svg viewBox="0 0 24 24"><path d="M12 3C6.5 3 2 6.9 2 11.7c0 2.7 1.4 5.1 3.7 6.6L5 22l4-2c.9.3 1.9.4 3 .4 5.5 0 10-3.9 10-8.7S17.5 3 12 3z"/></svg></div><h1>UR Mobile</h1></div>
   <input id="uid" type="text" autocomplete="username" autocapitalize="none" placeholder="ID">
   <input id="pw" type="password" autocomplete="current-password" placeholder="Password">
-  <div id="err"></div><button id="go">Open</button>
+  <div id="err"></div><button class="btn" id="go">Open</button>
 </div></div>
 
-<div id="app" class="hidden"><div class="shell"><div class="panel">
+<div id="app" class="hidden"><div class="shell"><div class="panel" id="home">
   <div class="head">
     <div class="logo"><svg viewBox="0 0 24 24"><path d="M12 3C6.5 3 2 6.9 2 11.7c0 2.7 1.4 5.1 3.7 6.6L5 22l4-2c.9.3 1.9.4 3 .4 5.5 0 10-3.9 10-8.7S17.5 3 12 3z"/></svg></div>
     <h1>UR Mobile</h1><div class="date" id="date"></div>
   </div>
 
+  <div class="today">
+    <h2>Today <span class="upd" id="upd"></span></h2>
+    <div class="tgrid">
+      <div><div class="v" id="tOrders">—</div><div class="k">Online Orders</div></div>
+      <div><div class="v" id="tSale">—</div><div class="k">Online Sale</div></div>
+      <div><div class="v" id="tNotify">—</div><div class="k">App Notifications</div></div>
+      <div><div class="v" id="tProducts">—</div><div class="k">Products Live</div></div>
+    </div>
+  </div>
+
   <div class="cards">
-    <div class="card"><h2>Live</h2><div class="orb green">3</div></div>
-    <div class="card"><h2>Pending</h2><span class="badge purple">6</span><div class="orb blue">6</div></div>
-    <div class="card pink"><h2>Not Connected</h2><span class="badge orange">2</span><div class="orb red">2</div></div>
+    <div class="card"><h2>Live</h2><div class="orb green">6</div></div>
+    <div class="card"><h2>Pending</h2><div class="orb blue">3</div></div>
+    <div class="card pink"><h2>Not Connected</h2><div class="orb red">2</div></div>
   </div>
 
-  <div class="lists">
-    <div class="list"><h2>Report</h2>
-      <div class="row"><span class="ic" style="background:#e0443e"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 4a6 6 0 1 1 0 12 6 6 0 0 1 0-12zm5.5-1.2a1.3 1.3 0 1 0 0 2.6 1.3 1.3 0 0 0 0-2.6z"/></svg></span><span class="name">Instagram</span><span class="st off">NOT CONNECTED</span></div>
-      <div class="row"><span class="ic" style="background:#f59e0b"><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg></span><span class="name">Google Review</span><span class="st wait">PENDING</span></div>
-      <div class="row"><span class="ic" style="background:#3b9bf0"><svg viewBox="0 0 24 24"><path d="M3 11v3l4 1 2 5h2l-2-5 9 4V5L7 10H3z"/></svg></span><span class="name">Ads</span><span class="st off">NOT CONNECTED</span></div>
-    </div>
+  <div class="lists" id="lists"></div>
+</div>
 
-    <div class="list"><h2>Customer</h2>
-      <div class="row"><span class="ic" style="background:#22c55e"><svg viewBox="0 0 24 24"><path d="M12 3C6.5 3 2 6.9 2 11.7c0 2.7 1.4 5.1 3.7 6.6L5 22l4-2c.9.3 1.9.4 3 .4 5.5 0 10-3.9 10-8.7S17.5 3 12 3z"/></svg></span><span class="name">WhatsApp</span><span class="st live">LIVE</span></div>
-      <div class="row"><span class="ic" style="background:#3b9bf0"><svg viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H9l-5 4V6a2 2 0 0 1 2-2z"/></svg></span><span class="name">SMS</span><span class="st live">LIVE</span></div>
-      <div class="row"><span class="ic" style="background:#8b5cf6"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.6 15.6 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.2 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.2.2 2.4.6 3.6a1 1 0 0 1-.3 1z"/></svg></span><span class="name">Calling — Zara</span><span class="st wait">PENDING</span></div>
-      <div class="row"><span class="ic" style="background:#f59e0b"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z"/></svg></span><span class="name">Chat Dashboard</span><span class="st wait">PENDING</span></div>
-    </div>
-
-    <div class="list"><h2>Marketing</h2>
-      <div class="row"><span class="ic" style="background:#f59e0b"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 5v2.1c1.7.3 3 1.4 3 3h-2c0-1-1-1.6-2-1.6s-2 .6-2 1.4c0 2.3 6 1.2 6 4.1 0 1.6-1.3 2.7-3 3V21h-2v-2.1c-1.7-.3-3-1.4-3-3h2c0 1 1 1.6 2 1.6s2-.6 2-1.4c0-2.3-6-1.2-6-4.1 0-1.6 1.3-2.7 3-3V7z"/></svg></span><span class="name">Coins</span><span class="st wait">PENDING</span></div>
-      <div class="row"><span class="ic" style="background:#e0443e"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4zM8 15l3-4 3 3 2-2 3 3v3H5z"/></svg></span><span class="name">Graphic / Pamphlet</span><span class="st wait">PENDING</span></div>
-      <div class="row"><span class="ic" style="background:#3b9bf0"><svg viewBox="0 0 24 24"><path d="M6 2h9l5 5v15H6zM9 12h8v2H9zm0 4h8v2H9z"/></svg></span><span class="name">Script</span><span class="st wait">PENDING</span></div>
-      <div class="row"><span class="ic" style="background:#22c55e"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4zM10 9l5 3-5 3z"/></svg></span><span class="name">Training Videos <span class="num">88</span></span><span class="st live">LIVE</span></div>
-    </div>
-  </div>
-</div></div></div>
+<div class="panel hidden" id="detail"></div>
+</div></div>
 
 <script>
 const H="15e5f1bb94927411f9bccddf106d3abc07c97437c9d02c32182dad447edcbd10";
 const $=id=>document.getElementById(id);
+const REVIEW="https://search.google.com/local/writereview?placeid=ChIJ02YplSbDaDkRDGJUh_67qkc";
+const ICON={
+ insta:'<svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 4a6 6 0 1 1 0 12 6 6 0 0 1 0-12zm5.5-1.2a1.3 1.3 0 1 0 0 2.6 1.3 1.3 0 0 0 0-2.6z"/></svg>',
+ star:'<svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg>',
+ mega:'<svg viewBox="0 0 24 24"><path d="M3 11v3l4 1 2 5h2l-2-5 9 4V5L7 10H3z"/></svg>',
+ chat:'<svg viewBox="0 0 24 24"><path d="M12 3C6.5 3 2 6.9 2 11.7c0 2.7 1.4 5.1 3.7 6.6L5 22l4-2c.9.3 1.9.4 3 .4 5.5 0 10-3.9 10-8.7S17.5 3 12 3z"/></svg>',
+ sms:'<svg viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H9l-5 4V6a2 2 0 0 1 2-2z"/></svg>',
+ phone:'<svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.6 15.6 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.2 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.2.2 2.4.6 3.6a1 1 0 0 1-.3 1z"/></svg>',
+ dash:'<svg viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z"/></svg>',
+ coin:'<svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 5v2.1c1.7.3 3 1.4 3 3h-2c0-1-1-1.6-2-1.6s-2 .6-2 1.4c0 2.3 6 1.2 6 4.1 0 1.6-1.3 2.7-3 3V21h-2v-2.1c-1.7-.3-3-1.4-3-3h2c0 1 1 1.6 2 1.6s2-.6 2-1.4c0-2.3-6-1.2-6-4.1 0-1.6 1.3-2.7 3-3V7z"/></svg>',
+ img:'<svg viewBox="0 0 24 24"><path d="M4 4h16v16H4zM8 15l3-4 3 3 2-2 3 3v3H5z"/></svg>',
+ doc:'<svg viewBox="0 0 24 24"><path d="M6 2h9l5 5v15H6zM9 12h8v2H9zm0 4h8v2H9z"/></svg>',
+ play:'<svg viewBox="0 0 24 24"><path d="M4 5h16v14H4zM10 9l5 3-5 3z"/></svg>'};
+const ST={live:["LIVE","live"],wait:["PENDING","wait"],off:["NOT CONNECTED","off"]};
+const ITEMS=[
+ {g:"Report",id:"instagram",name:"Instagram",icon:"insta",c:"#e0443e",st:"off",
+  rows:[["Account","@ur.mobilee"],["Followers","—"],["Reach","—"]],
+  btn:["Connect Instagram","https://agent.meta.ai/foa_ac_link/instagram"]},
+ {g:"Report",id:"review",name:"Google Review",icon:"star",c:"#f59e0b",st:"live",
+  rows:[["Shop","UR Mobile, Bhilwara"],["Review Link","Ready"]],
+  btn:["Open Review Page",REVIEW],copy:REVIEW},
+ {g:"Report",id:"ads",name:"Ads",icon:"mega",c:"#3b9bf0",st:"off",
+  rows:[["Meta Ads","Not Connected"],["Spend","—"],["Reach","—"]],
+  btn:["Connect Facebook Account","https://www.meta.com/help/accounts-center/589288436078759/"]},
+ {g:"Customer",id:"whatsapp",name:"WhatsApp",icon:"chat",c:"#22c55e",st:"live",
+  rows:[["Number","+91 93582 66679"],["Repair Messages","ON"],["Stock Messages","ON"],["Templates","8 Active"]]},
+ {g:"Customer",id:"sms",name:"SMS",icon:"sms",c:"#3b9bf0",st:"live",
+  rows:[["Sender","URMBLS"],["Repair SMS","ON"],["Stock SMS","ON"]]},
+ {g:"Customer",id:"calling",name:"Calling — Zara",icon:"phone",c:"#8b5cf6",st:"wait",
+  rows:[["Voice","Zara — Ready"],["Number","+91 22 6985 1815"],["Server","Pending"]]},
+ {g:"Customer",id:"chat",name:"Chat Dashboard",icon:"dash",c:"#f59e0b",st:"wait",
+  rows:[["WhatsApp","Live"],["Instagram","Not Connected"],["Facebook","Not Connected"]]},
+ {g:"Marketing",id:"coins",name:"Coins",icon:"coin",c:"#f59e0b",st:"wait",
+  rows:[["Loyalty Coins","Pending"]]},
+ {g:"Marketing",id:"graphic",name:"Graphic / Pamphlet",icon:"img",c:"#e0443e",st:"live",tool:"poster"},
+ {g:"Marketing",id:"script",name:"Script",icon:"doc",c:"#3b9bf0",st:"live",tool:"script"},
+ {g:"Marketing",id:"videos",name:'Training Videos <span class="num" id="vcount">88</span>',icon:"play",c:"#22c55e",st:"live",
+  rows:[["Videos","88"],["Staff App","Live"]],
+  btn:["Open Training App","https://training-app-gamma-red.vercel.app"]},
+];
+function renderLists(){
+ let html="",g="";
+ for(const it of ITEMS){
+  if(it.g!==g){if(g)html+="</div>";g=it.g;html+='<div class="list"><h2>'+g+"</h2>";}
+  html+='<div class="row" onclick="openItem(\''+it.id+'\')"><span class="ic" style="background:'+it.c+'">'+ICON[it.icon]+
+   '</span><span class="name">'+it.name+'</span><span class="st '+ST[it.st][1]+'">'+ST[it.st][0]+'</span><span class="chev">›</span></div>';
+ }
+ $("lists").innerHTML=html+"</div>";
+}
+function openItem(id){
+ const it=ITEMS.find(x=>x.id===id);if(!it)return;
+ let h='<button class="back" onclick="goHome()">← Back</button>'+
+  '<div class="dhead"><span class="ic" style="background:'+it.c+'">'+ICON[it.icon]+'</span><div><h1>'+
+  it.name.replace(/<[^>]+>/g,"")+'</h1><div class="st '+ST[it.st][1]+'">'+ST[it.st][0]+"</div></div></div>";
+ if(it.rows)h+='<div class="drows">'+it.rows.map(r=>'<div class="drow"><span class="k">'+r[0]+'</span><span class="v">'+r[1]+"</span></div>").join("")+"</div>";
+ if(it.tool==="poster")h+=
+  '<input class="field" id="pName" placeholder="Product name">'+
+  '<input class="field" id="pPrice" placeholder="Price — ₹" inputmode="numeric">'+
+  '<input class="field" id="pOffer" placeholder="Offer line">'+
+  '<canvas id="poster" width="1080" height="1080"></canvas>'+
+  '<button class="btn" onclick="dlPoster()">Download Poster</button>';
+ if(it.tool==="script")h+=
+  '<input class="field" id="sName" placeholder="Product name">'+
+  '<input class="field" id="sPrice" placeholder="Price — ₹" inputmode="numeric">'+
+  '<input class="field" id="sPoint" placeholder="Best point">'+
+  '<textarea class="field" id="sOut" readonly placeholder="Script"></textarea>'+
+  '<button class="btn" onclick="makeScript()">Make Script</button>'+
+  '<button class="btn ghost" onclick="copyText(\'sOut\',this)">Copy Script</button>';
+ if(it.btn)h+='<a class="btn" href="'+it.btn[1]+'" target="_blank" rel="noopener">'+it.btn[0]+"</a>";
+ if(it.copy)h+='<button class="btn ghost" onclick="copyVal(\''+it.copy+'\',this)">Copy Link</button>';
+ $("detail").innerHTML=h;$("home").classList.add("hidden");$("detail").classList.remove("hidden");
+ window.scrollTo(0,0);location.hash="/"+id;
+ if(it.tool==="poster"){["pName","pPrice","pOffer"].forEach(i=>$(i).oninput=drawPoster);drawPoster();}
+}
+function goHome(){$("detail").classList.add("hidden");$("home").classList.remove("hidden");location.hash="";window.scrollTo(0,0);}
+function copyVal(v,b){navigator.clipboard.writeText(v);b.textContent="Copied";}
+function copyText(id,b){navigator.clipboard.writeText($(id).value);b.textContent="Copied";}
+function drawPoster(){
+ const c=$("poster"),x=c.getContext("2d");
+ const name=$("pName").value||"Product Name",price=$("pPrice").value,offer=$("pOffer").value||"UR Mobile, Bhilwara";
+ const gr=x.createLinearGradient(0,0,1080,1080);gr.addColorStop(0,"#fde8e0");gr.addColorStop(.55,"#e3e8fb");gr.addColorStop(1,"#cfe4f7");
+ x.fillStyle=gr;x.fillRect(0,0,1080,1080);
+ x.fillStyle="rgba(255,255,255,.9)";x.beginPath();x.roundRect(70,70,940,940,60);x.fill();
+ x.fillStyle="#22c55e";x.beginPath();x.arc(540,250,74,0,7);x.fill();
+ x.fillStyle="#fff";x.font="800 64px Arial";x.textAlign="center";x.fillText("UR",540,272);
+ x.fillStyle="#17202b";x.font="800 54px Arial";x.fillText("UR Mobile",540,410);
+ x.font="700 62px Arial";
+ const words=name.split(" ");let line="",y=540;
+ for(const w of words){if((line+" "+w).length>18){x.fillText(line,540,y);y+=76;line=w;}else line=line?line+" "+w:w;}
+ x.fillText(line,540,y);
+ if(price){x.fillStyle="#159a52";x.font="800 96px Arial";x.fillText("₹"+price.replace(/[^\d,]/g,""),540,y+140);}
+ x.fillStyle="#7c8798";x.font="600 42px Arial";x.fillText(offer,540,940);
+}
+function dlPoster(){const a=document.createElement("a");a.download="ur-mobile-poster.png";a.href=$("poster").toDataURL("image/png");a.click();}
+function makeScript(){
+ const n=$("sName").value||"Product",p=$("sPrice").value,pt=$("sPoint").value||"quality ekdum best hai";
+ $("sOut").value=
+ "Hook (0-2 sec): Ruko! "+n+" lene se pehle ye sun lo!\n\n"+
+ n+": Main hoon "+n+". Meri sabse badi baat — "+pt+".\n\n"+
+ "Customer: Aur price?\n"+
+ n+": Sirf ₹"+(p||"—")+" — UR Mobile, Bhilwara par.\n\n"+
+ "End: Comment me batao, chahiye ya nahi? Video save kar lo!";
+}
+async function loadToday(){
+ const h=new Date().getHours();
+ $("tNotify").textContent=[10,14,20].filter(t=>h>=t).length+" / 3";
+ try{
+  const d=await (await fetch("data.json?t="+Date.now())).json();
+  $("tOrders").textContent=d.ordersToday;
+  $("tSale").textContent="₹"+Number(d.saleToday).toLocaleString("en-IN");
+  $("tProducts").textContent=Number(d.products).toLocaleString("en-IN");
+  $("upd").textContent="Updated "+d.updated;
+  const vc=$("vcount");if(vc&&d.videos)vc.textContent=d.videos;
+ }catch(e){$("upd").textContent="";}
+}
 function show(){$("login").classList.add("hidden");$("app").classList.remove("hidden");
-$("date").textContent=new Date().toLocaleDateString("en-IN",{weekday:"long",day:"numeric",month:"long",year:"numeric"});}
+ $("date").textContent=new Date().toLocaleDateString("en-IN",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+ renderLists();loadToday();
+ const id=location.hash.replace("#/","");if(id)openItem(id);}
 if(sessionStorage.getItem("hub3")==="1")show();
 async function tryPw(){
  const v=$("uid").value.trim().toLowerCase()+":"+$("pw").value.trim();
