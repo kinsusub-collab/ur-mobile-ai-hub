@@ -1,14 +1,14 @@
 {
  "date": "2026-12-18",
- "updated": "18 Dec, 04:11 PM",
- "updatedTs": 1797590488,
+ "updated": "18 Dec, 10:11 PM",
+ "updatedTs": 1797612084,
  "ordersToday": 1,
  "saleToday": 269,
  "ordersYesterday": 1,
  "saleYesterday": 1590,
- "productsActive": 3455,
- "productsDraft": 434,
- "toShip": 7,
+ "productsActive": 3453,
+ "productsDraft": 436,
+ "toShip": 6,
  "videos": 88,
  "products": [
   {
@@ -636,20 +636,20 @@
    "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/tessco-ibud-467-better.jpg?v=1796822098"
   },
   {
-   "title": "OnePlus Nord CE 2 Lite (6/128)",
-   "handle": "oneplus-nord-ce-2-lite",
-   "price": 5700,
-   "mrp": 0,
-   "stock": 0,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/oneplus-nord-ce-2-lite-white-1x1.jpg?v=1796646646"
-  },
-  {
    "title": "Spiral Cable Protector (1.5 mtr)",
    "handle": "spiral-cable-protector-1-5-mtr",
    "price": 10,
    "mrp": 0,
    "stock": 0,
    "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/spiral-protector-10-studio.jpg?v=1796524776"
+  },
+  {
+   "title": "OUD SONICELITE Wireless Sports Headphone",
+   "handle": "oud-sonicelite-wireless-sports-headphone-od-hp-39w",
+   "price": 220,
+   "mrp": 0,
+   "stock": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/oud-product-box.jpg?v=1796525224"
   }
  ]
 }
