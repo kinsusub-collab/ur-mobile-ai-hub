@@ -1,16 +1,24 @@
 {
  "date": "2026-12-21",
- "updated": "21 Dec, 04:11 PM",
- "updatedTs": 1797849696,
+ "updated": "21 Dec, 10:11 PM",
+ "updatedTs": 1797871285,
  "ordersToday": 0,
  "saleToday": 0,
  "ordersYesterday": 0,
  "saleYesterday": 0,
- "productsActive": 3453,
+ "productsActive": 3454,
  "productsDraft": 436,
  "toShip": 6,
  "videos": 88,
  "products": [
+  {
+   "title": "realme Buds T500 Pro",
+   "handle": "realme-buds-t500-pro",
+   "price": 2850,
+   "mrp": 0,
+   "stock": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/realme-buds-t500-pro.jpg?v=1797856230"
+  },
   {
    "title": "Vivo S2 FE 5g Activeted",
    "handle": "vivo-s2-fe-5g",
@@ -642,14 +650,6 @@
    "mrp": 0,
    "stock": 0,
    "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/spiral-protector-10-studio.jpg?v=1796524776"
-  },
-  {
-   "title": "OUD SONICELITE Wireless Sports Headphone",
-   "handle": "oud-sonicelite-wireless-sports-headphone-od-hp-39w",
-   "price": 220,
-   "mrp": 0,
-   "stock": 0,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/oud-product-box.jpg?v=1796525224"
   }
  ]
 }
