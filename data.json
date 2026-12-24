@@ -1,14 +1,14 @@
 {
  "date": "2026-12-24",
- "updated": "24 Dec, 04:11 PM",
- "updatedTs": 1798108881,
- "ordersToday": 0,
- "saleToday": 0,
+ "updated": "24 Dec, 10:11 PM",
+ "updatedTs": 1798130476,
+ "ordersToday": 2,
+ "saleToday": 288,
  "ordersYesterday": 1,
  "saleYesterday": 89,
  "productsActive": 3441,
  "productsDraft": 473,
- "toShip": 7,
+ "toShip": 9,
  "videos": 88,
  "products": [
   {
