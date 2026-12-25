@@ -1,14 +1,14 @@
 {
  "date": "2026-12-25",
- "updated": "25 Dec, 10:11 AM",
- "updatedTs": 1798173676,
- "ordersToday": 0,
- "saleToday": 0,
+ "updated": "25 Dec, 04:11 PM",
+ "updatedTs": 1798195281,
+ "ordersToday": 1,
+ "saleToday": 439,
  "ordersYesterday": 2,
  "saleYesterday": 288,
  "productsActive": 3441,
  "productsDraft": 473,
- "toShip": 9,
+ "toShip": 7,
  "videos": 88,
  "products": [
   {
@@ -352,7 +352,7 @@
    "handle": "vingajoy-bt-95-music-buds",
    "price": 390,
    "mrp": 549,
-   "stock": 10,
+   "stock": 9,
    "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/vingajoy-bt-95-ai-1x1.jpg?v=1797928270"
   },
   {
