@@ -1,16 +1,24 @@
 {
  "date": "2026-12-26",
- "updated": "26 Dec, 10:11 AM",
- "updatedTs": 1798260077,
+ "updated": "26 Dec, 04:11 PM",
+ "updatedTs": 1798281677,
  "ordersToday": 0,
  "saleToday": 0,
  "ordersYesterday": 1,
  "saleYesterday": 439,
- "productsActive": 3444,
+ "productsActive": 3445,
  "productsDraft": 474,
  "toShip": 7,
  "videos": 88,
  "products": [
+  {
+   "title": "X-Pro Max (4/64GB) - Used",
+   "handle": "x-pro-max-4-64-used",
+   "price": 6000,
+   "mrp": 0,
+   "stock": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/x-pro-max-4-64-used-studio-1x1.jpg?v=1798281351"
+  },
   {
    "title": "iPhone 12 (64GB) - Used",
    "handle": "iphone-12-64gb-used",
@@ -642,14 +650,6 @@
    "mrp": 0,
    "stock": 3,
    "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/flymate-28.jpg?v=1797010846"
-  },
-  {
-   "title": "Mindesa Trolley Bag",
-   "handle": "mindesa-trolley-bag-set-of-3",
-   "price": 1050,
-   "mrp": 0,
-   "stock": 16,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/media-generation-mindesa-trolley-set-purple-0-a174b771-a868-4181-8751-914f74a0fa87.jpg?v=1797008899"
   }
  ]
 }
