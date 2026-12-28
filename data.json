@@ -1,655 +1,655 @@
 {
  "date": "2026-12-28",
- "updated": "28 Dec, 10:11 AM",
- "updatedTs": 1798432875,
+ "updated": "28 Dec, 04:11 PM",
+ "updatedTs": 1798454476,
  "ordersToday": 0,
  "saleToday": 0,
  "ordersYesterday": 1,
  "saleYesterday": 99,
- "productsActive": 3445,
- "productsDraft": 477,
- "toShip": 8,
+ "productsActive": 3541,
+ "productsDraft": 515,
+ "toShip": 6,
  "videos": 88,
  "products": [
   {
-   "title": "Action Camera LK-032 180 Degree Rotate",
-   "handle": "action-camera-lk-032",
-   "price": 2100,
+   "title": "iPhone 18 Pro Max",
+   "handle": "iphone-18-pro-max-indian",
+   "price": 146500,
    "mrp": 0,
-   "stock": 0,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/action-camera-lk-032.jpg?v=1798387792"
+   "stock": 70,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/iphone-18-pro-max-indian.jpg?v=1798449369"
   },
   {
-   "title": "X-Pro Max (4/64GB) - Used",
-   "handle": "x-pro-max-4-64-used",
-   "price": 6000,
+   "title": "iPhone 18 Pro",
+   "handle": "iphone-18-pro-indian",
+   "price": 135990,
    "mrp": 0,
-   "stock": 0,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/x-pro-max-4-64-used-studio-1x1.jpg?v=1798281351"
+   "stock": 70,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/iphone-18-pro-indian.jpg?v=1798449355"
   },
   {
-   "title": "iPhone 12 (64GB) - Used",
-   "handle": "iphone-12-64gb-used",
-   "price": 11500,
-   "mrp": 0,
-   "stock": 0,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/iphone-12-64gb-used-whitebg-1x1.jpg?v=1798206698"
-  },
-  {
-   "title": "iPhone 13 Pro 128GB Used",
-   "handle": "iphone-13-pro-128gb-used",
-   "price": 26500,
-   "mrp": 0,
-   "stock": 0,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/iphone-13-pro-128gb-used.jpg?v=1798205282"
-  },
-  {
-   "title": "Redmi 15 (6/128) - Used",
-   "handle": "redmi-15-6-128-used",
-   "price": 9800,
-   "mrp": 0,
-   "stock": 0,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/redmi-15-6-128-used-whitebg-1x1.jpg?v=1798205271"
-  },
-  {
-   "title": "iPhone 15 Pro Max (256GB) - Used",
-   "handle": "iphone-15-pro-max-256gb-used",
-   "price": 58500,
-   "mrp": 0,
-   "stock": 0,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/iphone-15-pro-max-256gb-used-ai-sticker-whitebg-1x1.jpg?v=1797943505"
-  },
-  {
-   "title": "iPhone 11 (128GB) Red - Used",
-   "handle": "iphone-11-red-128gb-used",
-   "price": 12800,
-   "mrp": 0,
-   "stock": 0,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/iphone-11-red-128gb-sticker-ai-whitebg-v2-1x1.jpg?v=1797943681"
-  },
-  {
-   "title": "Hydra Tumbler 1200ml with Handle",
-   "handle": "hydra-tumbler-1200ml-with-handle",
-   "price": 440,
-   "mrp": 0,
-   "stock": 0,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/hydra-tumbler-ai-1x1.jpg?v=1797936392"
-  },
-  {
-   "title": "Cute Unicorn Toy for Kids",
-   "handle": "cute-unicorn-toy-for-kids",
-   "price": 90,
+   "title": "OnePlus Pad Lite",
+   "handle": "oneplus-pad-lite-wifi",
+   "price": 21699,
    "mrp": 0,
    "stock": 10,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/unicorn-toy-ai-1x1.jpg?v=1797934025"
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/oneplus-pad-lite-final.jpg?v=1798451271"
   },
   {
-   "title": "Rabbit Guitar Toy",
-   "handle": "rabbit-guitar-toy",
-   "price": 90,
+   "title": "Samsung Galaxy Tab A11 Plus 5G",
+   "handle": "samsung-galaxy-tab-a11-plus-5g-wifi",
+   "price": 22600,
    "mrp": 0,
-   "stock": 10,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/rabbit-guitar-toy-ai-1x1.jpg?v=1797933994"
-  },
-  {
-   "title": "Crawling Panda Toy",
-   "handle": "crawling-panda-toy",
-   "price": 90,
-   "mrp": 0,
-   "stock": 10,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/crawling-panda-toy-ai-1x1.jpg?v=1797933980"
-  },
-  {
-   "title": "Snacky Lunch Box",
-   "handle": "snacky-lunch-box",
-   "price": 150,
-   "mrp": 0,
-   "stock": 0,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/snacky-lunch-box-ai-1x1.jpg?v=1797933981"
-  },
-  {
-   "title": "Cute Panda Toy",
-   "handle": "cute-panda-toy",
-   "price": 90,
-   "mrp": 0,
-   "stock": 10,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/panda-toy-ai-1x1.jpg?v=1797933967"
-  },
-  {
-   "title": "Unicorn Lunch Box for Kids",
-   "handle": "unicorn-lunch-box-for-kids",
-   "price": 280,
-   "mrp": 0,
-   "stock": 0,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/unicorn-lunch-box-ai-1x1.jpg?v=1797933938"
-  },
-  {
-   "title": "Labubu Tumbler with Handle and Straw",
-   "handle": "labubu-tumbler-with-handle-and-straw",
-   "price": 630,
-   "mrp": 0,
-   "stock": 10,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/labubu-tumbler-ai-1x1.jpg?v=1797933890"
-  },
-  {
-   "title": "KDM Krypton 65W Travel Charger KM-CH398",
-   "handle": "kdm-krypton-65w-travel-charger-km-ch398",
-   "price": 520,
-   "mrp": 0,
-   "stock": 0,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/kdm-krypton-ai-1x1.jpg?v=1797933456"
-  },
-  {
-   "title": "realme Buds T110 Second Hand",
-   "handle": "realme-buds-t110-second-hand",
-   "price": 490,
-   "mrp": 0,
-   "stock": 0,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/realme-buds-t110-second-hand-ai-1x1.jpg?v=1797932627"
-  },
-  {
-   "title": "VIP Scorpio Spray Remote Control Car",
-   "handle": "vip-scorpio-spray-remote-control-car",
-   "price": 590,
-   "mrp": 0,
-   "stock": 0,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/vip-scorpio-whitebg-1x1.jpg?v=1797930515"
-  },
-  {
-   "title": "Baofeng BF-888S Walkie Talkie",
-   "handle": "baofeng-bf-888s-walkie-talkie",
-   "price": 1590,
-   "mrp": 0,
-   "stock": 10,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/baofeng-bf-888s-ai-1x1.jpg?v=1797928196"
-  },
-  {
-   "title": "vivo 4A Type-C Cable",
-   "handle": "vivo-4a-type-c-cable",
-   "price": 590,
-   "mrp": 0,
-   "stock": 0,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/vivo-4a-type-c-cable-ai-1x1.jpg?v=1797927045"
-  },
-  {
-   "title": "Xiaomi Sonic Charge 3.0 Charger 33W",
-   "handle": "xiaomi-sonic-charge-3-0-charger-33w",
-   "price": 1090,
-   "mrp": 0,
-   "stock": 0,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/xiaomi-sonic-charge-33w-ai-1x1.jpg?v=1797926978"
-  },
-  {
-   "title": "Xiaomi Power Bank 4i 20000mAh 33W Sonic Charge",
-   "handle": "xiaomi-power-bank-4i-20000mah-33w",
-   "price": 2190,
-   "mrp": 0,
-   "stock": 10,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/xiaomi-power-bank-4i-20000mah-ai-1x1.jpg?v=1797926778"
-  },
-  {
-   "title": "UBON Pod Master GT-445 Wireless Microphone",
-   "handle": "ubon-pod-master-gt-445",
-   "price": 870,
-   "mrp": 0,
-   "stock": 10,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/ubon-pod-master-gt-445-ai-1x1.jpg?v=1797926660"
-  },
-  {
-   "title": "Fastrack Analog Watch",
-   "handle": "fastrack-analog-watch",
-   "price": 120,
-   "mrp": 0,
-   "stock": 0,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/fastrack-watch-ai-1x1.jpg?v=1797926588"
-  },
-  {
-   "title": "MZ M32VP Wireless Soundbar",
-   "handle": "mz-m32vp",
-   "price": 520,
-   "mrp": 0,
-   "stock": 0,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/mz-m32vp-ai-1x1.jpg?v=1797926543"
-  },
-  {
-   "title": "MZ M33VP Portable Wireless Speaker with Wireless Mic",
-   "handle": "mz-m33vp",
-   "price": 1700,
-   "mrp": 0,
-   "stock": 10,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/mz-m33vp-ai-1x1.jpg?v=1797926398"
-  },
-  {
-   "title": "realme Buds T500 Pro",
-   "handle": "realme-buds-t500-pro",
-   "price": 2850,
-   "mrp": 0,
-   "stock": 0,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/realme-buds-t500-pro.jpg?v=1797856230"
-  },
-  {
-   "title": "Vivo S2 FE 5g Activeted",
-   "handle": "vivo-s2-fe-5g",
-   "price": 29490,
-   "mrp": 35099,
-   "stock": 15,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/2661740.jpg?v=1797434418"
-  },
-  {
-   "title": "Vivo Y51 Pro 5G Activeted",
-   "handle": "vivo-y51-pro-5g-activeted",
-   "price": 27700,
-   "mrp": 29599,
-   "stock": 15,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/2661588.jpg?v=1797433333"
-  },
-  {
-   "title": "Vivo Y31 Pro 5G",
-   "handle": "vivo-y31-pro-5g",
-   "price": 27400,
-   "mrp": 29599,
-   "stock": 9,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/2661531.jpg?v=1797432747"
-  },
-  {
-   "title": "Vivo Y31t 5G Activeted",
-   "handle": "vivo-y31t-5g-activeted",
-   "price": 24190,
-   "mrp": 28599,
-   "stock": 16,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/2661395.jpg?v=1797431876"
-  },
-  {
-   "title": "Rock Rover Car toy",
-   "handle": "rock-rover-car-toy",
-   "price": 590,
-   "mrp": 899,
-   "stock": 10,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/2660771.webp?v=1797428710"
-  },
-  {
-   "title": "Formula RC Car",
-   "handle": "formula-rc-car",
-   "price": 590,
-   "mrp": 799,
-   "stock": 9,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/2660474.webp?v=1797427119"
-  },
-  {
-   "title": "Dazzling Sword Toy",
-   "handle": "dazzling-sword-toy",
-   "price": 440,
-   "mrp": 699,
-   "stock": 10,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/2660408.webp?v=1797426423"
-  },
-  {
-   "title": "Rock Rover Remote Control Car",
-   "handle": "rock-rover-remote-control-car",
-   "price": 590,
-   "mrp": 0,
-   "stock": 10,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/2659998_86e8fcb8-8a5c-44e1-a43c-4817213682b9.webp?v=1797425716"
-  },
-  {
-   "title": "SanDisk Ultra 128GB microSD Card",
-   "handle": "sandisk-ultra-128gb",
-   "price": 1890,
-   "mrp": 2290,
-   "stock": 7,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/sandisk-ultra-128gb-ai-1x1.jpg?v=1797929070"
-  },
-  {
-   "title": "Vivo Y31 5G",
-   "handle": "vivo-y31-5g-1",
-   "price": 26400,
-   "mrp": 28999,
-   "stock": 6,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/2657091.webp?v=1797411166"
-  },
-  {
-   "title": "Vivo Y21 5G Activated",
-   "handle": "vivo-y21-5g-activated",
-   "price": 20900,
-   "mrp": 0,
-   "stock": 7,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/2646612_6f7380c1-f908-4b9d-bcda-f2499b64249c.jpg?v=1797404644"
-  },
-  {
-   "title": "Travelite Trolley Bag",
-   "handle": "travelite-trolley-bag",
-   "price": 2350,
-   "mrp": 3199,
-   "stock": 10,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/2648911.jpg?v=1797345262"
-  },
-  {
-   "title": "Grow more trolley bag",
-   "handle": "grow-more-trolley-bag",
-   "price": 1990,
-   "mrp": 2499,
-   "stock": 10,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/2648704.jpg?v=1797344065"
-  },
-  {
-   "title": "Turquoise Trolley Bag",
-   "handle": "turquoise-trolley-bag",
-   "price": 1580,
-   "mrp": 0,
-   "stock": 8,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/2648627.jpg?v=1797343680"
-  },
-  {
-   "title": "Travellion Black Trolley Bag Combo",
-   "handle": "travellion-black-trolley-bag-combo",
-   "price": 2090,
-   "mrp": 0,
-   "stock": 10,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/2648481.jpg?v=1797343106"
-  },
-  {
-   "title": "Vivo Y21 5G",
-   "handle": "vivo-y21-5g",
-   "price": 19300,
-   "mrp": 26599,
-   "stock": 25,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/2646612.jpg?v=1797331924"
-  },
-  {
-   "title": "Vivo Y19s 5G",
-   "handle": "vivo-y19s-5g",
-   "price": 17000,
-   "mrp": 19599,
-   "stock": 10,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/2646506.jpg?v=1797331449"
-  },
-  {
-   "title": "Vivo Y11 5g",
-   "handle": "vivo-y11-5g-1",
-   "price": 16990,
-   "mrp": 21999,
    "stock": 20,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/2645158.png?v=1797324293"
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/samsung-galaxy-tab-a11-plus-5g-wifi.jpg?v=1798449775"
   },
   {
-   "title": "Vivo Y11 5g Activated",
-   "handle": "vivo-y11-5g",
-   "price": 16490,
-   "mrp": 19599,
-   "stock": 20,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/2645158.png?v=1797324293"
-  },
-  {
-   "title": "Vivo YO5 4g",
-   "handle": "vivo-yo5",
-   "price": 14790,
-   "mrp": 17599,
+   "title": "Samsung Galaxy Tab A9 4G SIM",
+   "handle": "samsung-galaxy-tab-a9-4g-sim",
+   "price": 17200,
+   "mrp": 0,
    "stock": 10,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/2644853.png?v=1797323217"
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/samsung-galaxy-tab-a9-4g-sim_e0ec3c3b-f67d-4875-bdd3-bd54ffaab9e5.jpg?v=1798449776"
   },
   {
-   "title": "VingaJoy BT-95 Music Buds",
-   "handle": "vingajoy-bt-95-music-buds",
-   "price": 390,
-   "mrp": 549,
-   "stock": 9,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/vingajoy-bt-95-ai-1x1.jpg?v=1797928270"
-  },
-  {
-   "title": "Captain Pendrive 8GB Flash Drive",
-   "handle": "captain-8gb-usb-flash-drive",
-   "price": 410,
-   "mrp": 549,
-   "stock": 10,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/captain-pendrive-8gb-ai-1x1.jpg?v=1797929983"
-  },
-  {
-   "title": "Captain Pendrive 4GB Flash Drive",
-   "handle": "captain-flash-drive",
-   "price": 350,
-   "mrp": 499,
-   "stock": 10,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/captain-pendrive-4gb-ai-1x1.jpg?v=1797930015"
-  },
-  {
-   "title": "EVM 4GB SDHC Memory Card",
-   "handle": "evm-4gb-sdhc-memory-card",
-   "price": 610,
-   "mrp": 799,
-   "stock": 10,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/evm-sd-hc-4gb-ai.jpg?v=1797929979"
-  },
-  {
-   "title": "Captain 4GB Micro SD Card",
-   "handle": "captain-4gb-micro-sd-card",
-   "price": 350,
-   "mrp": 499,
-   "stock": 10,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/captain-4gb-micro-sd-ai-1x1.jpg?v=1797929976"
-  },
-  {
-   "title": "Captain 8GB Micro SD Card",
-   "handle": "captain-memory-card-1",
-   "price": 390,
-   "mrp": 599,
-   "stock": 10,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/captain-8gb-micro-sd-ai-1x1.jpg?v=1797929980"
-  },
-  {
-   "title": "Priya Memory Card 8GB",
-   "handle": "priya-8gb-micro-sd-card",
-   "price": 390,
-   "mrp": 599,
-   "stock": 10,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/priya-memory-card-8gb-ai-1x1.jpg?v=1797929928"
-  },
-  {
-   "title": "Priya 8GB USB 3.0 Pendrive",
-   "handle": "priya-8gb-usb-3-0-flash-drive",
-   "price": 420,
-   "mrp": 640,
-   "stock": 10,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/priya-8gb-usb-ai-1x1.jpg?v=1797929879"
-  },
-  {
-   "title": "SanDisk Ultra Flair 512GB USB 3.0 Pendrive",
-   "handle": "sandisk-pen-drive",
-   "price": 6100,
-   "mrp": 6899,
-   "stock": 10,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/sandisk-ultra-flair-512gb-ai-1x1.jpg?v=1797929651"
-  },
-  {
-   "title": "SanDisk Ultra Flair 256GB USB 3.0 Pendrive",
-   "handle": "sandisk-flash-drive",
-   "price": 2590,
-   "mrp": 2999,
-   "stock": 10,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/sandisk-ultra-flair-256gb-ai-1x1.jpg?v=1797929599"
-  },
-  {
-   "title": "Captain 32GB Micro SD Card",
-   "handle": "captain-32gb-micro-sd-card",
-   "price": 590,
-   "mrp": 799,
-   "stock": 10,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/captain-32gb-micro-sd-ai-1x1.jpg?v=1797929626"
-  },
-  {
-   "title": "Priya Memory Card 32GB",
-   "handle": "priya-32gb-micro-sd-card",
-   "price": 650,
-   "mrp": 899,
-   "stock": 10,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/priya-memory-card-32gb-ai-1x1.jpg?v=1797929693"
-  },
-  {
-   "title": "Captain Pendrive 32GB Flash Drive",
-   "handle": "captain-32gb-flash-drive",
-   "price": 590,
-   "mrp": 749,
-   "stock": 10,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/captain-pendrive-32gb-ai-1x1.jpg?v=1797929706"
-  },
-  {
-   "title": "Captain 64GB Pendrive Flash Drive",
-   "handle": "captain-64gb-flash-drive",
-   "price": 690,
-   "mrp": 899,
-   "stock": 10,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/captain-pendrive-64gb-ai-1x1.jpg?v=1797929450"
-  },
-  {
-   "title": "Captain 64GB Memory Card",
-   "handle": "captain-64gb-memory-card",
-   "price": 890,
-   "mrp": 1200,
-   "stock": 10,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/2610569.jpg?v=1797069958"
-  },
-  {
-   "title": "WD My Passport 2TB Portable Hard Disk",
-   "handle": "hard-drive",
-   "price": 10500,
-   "mrp": 12999,
-   "stock": 10,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/wd-my-passport-2tb-ai-1x1.jpg?v=1797928783"
-  },
-  {
-   "title": "SanDisk microSDHC 16GB Memory Card",
-   "handle": "sandisk-memory-card-1",
-   "price": 880,
-   "mrp": 1299,
-   "stock": 10,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/sandisk-microsdhc-16gb-ai-1x1.jpg?v=1797929517"
-  },
-  {
-   "title": "SanDisk Ultra SDXC 64GB Memory Card",
-   "handle": "sandisk-memory-card",
-   "price": 1490,
-   "mrp": 1800,
-   "stock": 10,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/sandisk-ultra-sdxc-64gb-ai-1x1.jpg?v=1797929151"
-  },
-  {
-   "title": "Priya 64GB USB 3.0 Pendrive",
-   "handle": "usb-3-0-flash-drive",
-   "price": 880,
-   "mrp": 1099,
-   "stock": 10,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/priya-64gb-usb-ai-1x1.jpg?v=1797929149"
-  },
-  {
-   "title": "Captain 16GB Micro SD Card",
-   "handle": "captain-memory-card",
-   "price": 490,
-   "mrp": 699,
-   "stock": 10,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/captain-16gb-micro-sd-ai-1x1.jpg?v=1797929356"
-  },
-  {
-   "title": "Captain 16GB Flash Drive",
-   "handle": "captain-16gb-flash-drive-1",
-   "price": 490,
-   "mrp": 699,
-   "stock": 10,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/2609898.jpg?v=1797065430"
-  },
-  {
-   "title": "Captain Pendrive 16GB Flash Drive",
-   "handle": "captain-16gb-flash-drive",
-   "price": 450,
-   "mrp": 699,
-   "stock": 10,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/captain-pendrive-16gb-ai-1x1.jpg?v=1797929465"
-  },
-  {
-   "title": "Geonix 128GB Micro SD Card",
-   "handle": "geonix-128gb-microsd",
-   "price": 1520,
-   "mrp": 1999,
-   "stock": 10,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/geonix-128gb-microsd-ai-1x1.jpg?v=1797928629"
-  },
-  {
-   "title": "SanDisk Cruzer Blade 128GB Pen Drive",
-   "handle": "sandisk-pendrive",
-   "price": 1190,
-   "mrp": 1299,
-   "stock": 10,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/sandisk-cruzer-blade-128gb-ai-1x1.jpg?v=1797928786"
-  },
-  {
-   "title": "WD My Passport 1TB Portable Hard Disk",
-   "handle": "portable-hard-disk",
-   "price": 9000,
-   "mrp": 10999,
-   "stock": 10,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/wd-my-passport-1tb-ai-1x1.jpg?v=1797928334"
-  },
-  {
-   "title": "Samsung SD Adapter for microSD",
-   "handle": "samsung-microsd",
-   "price": 40,
-   "mrp": 90,
-   "stock": 15,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/samsung-sd-adapter-ai-1x1.jpg?v=1797934569"
-  },
-  {
-   "title": "Transparent Blue Police Car Toy",
-   "handle": "transparent-blue-police-car",
-   "price": 120,
-   "mrp": 299,
-   "stock": 15,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/police-car-toy-ai-1x1.jpg?v=1797929966"
-  },
-  {
-   "title": "Yellow Dump Truck Toy",
-   "handle": "monster-dumper-truck-toy",
-   "price": 120,
-   "mrp": 199,
-   "stock": 15,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/yellow-dump-truck-toy-ai-1x1.jpg?v=1797930028"
-  },
-  {
-   "title": "JCB Backhoe Loader Toy",
-   "handle": "jcb-backhoe-loader-toy",
-   "price": 130,
-   "mrp": 249,
-   "stock": 11,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/jcb-toy-ai-1x1.jpg?v=1797930046"
-  },
-  {
-   "title": "SWISS ERA Trolley Bag",
-   "handle": "swiss-era-trolley-bag-multicolour-set-of-3",
+   "title": "Itel Ace 4 Shine",
+   "handle": "itel-ace-4-shine",
    "price": 1650,
    "mrp": 0,
-   "stock": 18,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/swiss-era-trolley-bag-multicolour.jpg?v=1797010149"
+   "stock": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/itel-ace-4-shine_9035a908-077c-4182-af97-7801479f7ed3.jpg?v=1798449772"
   },
   {
-   "title": "TRAVELINN Trolley Bag - Maroon Wavy",
-   "handle": "travelman-trolley-bag-maroon-wavy-set-of-3",
-   "price": 1550,
+   "title": "HMD Vibe 2",
+   "handle": "hmd-vibe-2",
+   "price": 13050,
+   "mrp": 0,
+   "stock": 20,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/hmd-vibe-2_26e3f189-5fc8-439c-be81-44c9aa2b073f.jpg?v=1798449767"
+  },
+  {
+   "title": "Poco M8 5G",
+   "handle": "poco-m8-5g",
+   "price": 24150,
+   "mrp": 0,
+   "stock": 20,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/poco-m8-5g_495d63a5-6450-4470-b58e-dbc63d776b65.jpg?v=1798449761"
+  },
+  {
+   "title": "Redmi 17C",
+   "handle": "redmi-17c",
+   "price": 19550,
+   "mrp": 0,
+   "stock": 20,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/redmi-17c_ac86adf4-049d-4e32-bdde-f1770e98fa28.jpg?v=1798449759"
+  },
+  {
+   "title": "Redmi 15C Activated",
+   "handle": "redmi-15c-activated",
+   "price": 16690,
+   "mrp": 0,
+   "stock": 10,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/redmi-15c-activated.jpg?v=1798449780"
+  },
+  {
+   "title": "OnePlus Nord 6 5G",
+   "handle": "oneplus-nord-6-5g",
+   "price": 45190,
+   "mrp": 0,
+   "stock": 10,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/oneplus-nord-6-5g_fb5a29c8-3355-455a-aa14-b4ac548faae4.jpg?v=1798449755"
+  },
+  {
+   "title": "OnePlus N6x",
+   "handle": "oneplus-n6x",
+   "price": 17690,
+   "mrp": 0,
+   "stock": 20,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/oneplus-n6x_9dac0dbe-de4a-4346-9300-547b50cc669d.jpg?v=1798449765"
+  },
+  {
+   "title": "Nothing Phone 4B",
+   "handle": "nothing-phone-4b",
+   "price": 33600,
+   "mrp": 0,
+   "stock": 20,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/nothing-phone-4b_4e0821d0-e2d6-4da3-b5d8-edcb48fc51c9.jpg?v=1798449745"
+  },
+  {
+   "title": "AI+ Nova Tab SIM 5G",
+   "handle": "ai-nova-tab-sim-5g",
+   "price": 16200,
+   "mrp": 0,
+   "stock": 10,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/ai-nova-tab-sim-5g.jpg?v=1798449748"
+  },
+  {
+   "title": "AI+ Nova Ultra 5G",
+   "handle": "ai-nova-ultra-5g",
+   "price": 21190,
+   "mrp": 0,
+   "stock": 10,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/ai-nova-ultra-5g_54849748-cd4d-4519-b690-552fc2aa2961.jpg?v=1798449743"
+  },
+  {
+   "title": "AI+ Pulse 2 FE",
+   "handle": "ai-pulse-2-fe",
+   "price": 9890,
+   "mrp": 0,
+   "stock": 10,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/ai-pulse-2-fe_989425be-a67d-4296-a4e8-97f9944db284.jpg?v=1798449757"
+  },
+  {
+   "title": "Samsung Galaxy Z Fold 8 Activated",
+   "handle": "samsung-galaxy-z-fold-8-activated",
+   "price": 140199,
+   "mrp": 0,
+   "stock": 10,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/samsung-galaxy-z-fold-8-activated_4f54cc35-9da9-4aa0-9b35-8cfdf5994106.jpg?v=1798449741"
+  },
+  {
+   "title": "Samsung Galaxy Z Fold 7",
+   "handle": "samsung-galaxy-z-fold-7",
+   "price": 129200,
+   "mrp": 0,
+   "stock": 10,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/samsung-galaxy-z-fold-7_704a1e2c-25dc-4c9f-b109-3f1b1c47fbe1.jpg?v=1798449728"
+  },
+  {
+   "title": "Samsung Galaxy S25 FE",
+   "handle": "samsung-galaxy-s25-fe",
+   "price": 44200,
+   "mrp": 0,
+   "stock": 20,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/samsung-galaxy-s25-fe_f1dcf662-62e2-4609-8d46-980c0d8ba799.jpg?v=1798449725"
+  },
+  {
+   "title": "Samsung Galaxy M17e 5G",
+   "handle": "samsung-galaxy-m17e-5g",
+   "price": 17200,
+   "mrp": 0,
+   "stock": 20,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/samsung-galaxy-m17e-5g_7aadfa60-983b-47b8-a76c-1989467ebf12.jpg?v=1798449732"
+  },
+  {
+   "title": "Samsung Galaxy M17 5G",
+   "handle": "samsung-galaxy-m17-5g",
+   "price": 19100,
+   "mrp": 0,
+   "stock": 10,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/samsung-galaxy-m17-5g_2d2edb0f-8705-4b64-839d-705f7b19454f.jpg?v=1798449720"
+  },
+  {
+   "title": "Samsung Galaxy F70 Pro 5G",
+   "handle": "samsung-galaxy-f70-pro-5g",
+   "price": 27100,
+   "mrp": 0,
+   "stock": 10,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/samsung-galaxy-f70-pro-5g_4fdf175b-4a6d-4d0b-9c67-c3aff27e83d0.jpg?v=1798449742"
+  },
+  {
+   "title": "Samsung Galaxy F70e 5G",
+   "handle": "samsung-galaxy-f70e-5g",
+   "price": 17100,
+   "mrp": 0,
+   "stock": 10,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/samsung-galaxy-f70e-5g_7aaf6ece-f645-4ddb-992e-14d4feac4e14.jpg?v=1798449714"
+  },
+  {
+   "title": "Oppo Reno 16c",
+   "handle": "oppo-reno-16c",
+   "price": 38690,
+   "mrp": 0,
+   "stock": 40,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/oppo-reno-16c_b2f06d43-4712-49e1-82ee-81d657c8f38f.jpg?v=1798449718"
+  },
+  {
+   "title": "Oppo Reno 15 Pro Activated",
+   "handle": "oppo-reno-15-pro-activated",
+   "price": 52200,
+   "mrp": 0,
+   "stock": 20,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/oppo-reno-15-pro-activated_acef7558-1186-43b1-aa10-fd3bbe7cc81c.jpg?v=1798449729"
+  },
+  {
+   "title": "Oppo F35 Pro",
+   "handle": "oppo-f35-pro",
+   "price": 34190,
+   "mrp": 0,
+   "stock": 60,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/oppo-f35-pro_a488098e-2173-4413-803c-149d72064ae5.jpg?v=1798449709"
+  },
+  {
+   "title": "Oppo F35",
+   "handle": "oppo-f35",
+   "price": 29190,
+   "mrp": 0,
+   "stock": 30,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/oppo-f35_2d1416e2-565f-4ebf-b1a1-f25bf16730b3.jpg?v=1798449710"
+  },
+  {
+   "title": "Oppo K14 Plus",
+   "handle": "oppo-k14-plus",
+   "price": 29600,
+   "mrp": 0,
+   "stock": 30,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/oppo-k14-plus_fc1cf0da-01d3-447d-929e-051a83fb9328.jpg?v=1798449699"
+  },
+  {
+   "title": "Vivo V80",
+   "handle": "vivo-v80",
+   "price": 47200,
+   "mrp": 0,
+   "stock": 70,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/vivo-v80_cfbd39b8-f74c-4375-9012-aa77188eed4a.jpg?v=1798449707"
+  },
+  {
+   "title": "Vivo V80 FE Activated",
+   "handle": "vivo-v80-fe-activated",
+   "price": 40690,
+   "mrp": 0,
+   "stock": 20,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/vivo-v80-fe-activated_5fb83fe0-5af7-4ab5-aee5-dce892418b0d.jpg?v=1798449700"
+  },
+  {
+   "title": "Vivo Y31 Pro Activated",
+   "handle": "vivo-y31-pro-activated",
+   "price": 27600,
+   "mrp": 0,
+   "stock": 10,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/vivo-y31-pro-activated_1c6ef95b-ff6f-4bcb-8755-9c70f940e6a1.jpg?v=1798449697"
+  },
+  {
+   "title": "iPhone 13 Refurbished",
+   "handle": "iphone-13-japan-a-plus-refurbished",
+   "price": 30490,
+   "mrp": 0,
+   "stock": 40,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/iphone-13-japan-a-plus-refurbished_b1027696-2882-4c76-88c3-d942cb09044a.jpg?v=1798449349"
+  },
+  {
+   "title": "iPhone 15 Pro Refurbished",
+   "handle": "iphone-15-pro-usa-natural-titanium-refurbished",
+   "price": 57490,
+   "mrp": 0,
+   "stock": 40,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/iphone-15-pro-usa-natural-titanium-refurbished_89f222a0-3ee7-45c0-a141-aa1ed9073f08.jpg?v=1798449372"
+  },
+  {
+   "title": "iPhone 14 Pro Refurbished",
+   "handle": "iphone-14-pro-usa-refurbished",
+   "price": 47490,
+   "mrp": 0,
+   "stock": 40,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/iphone-14-pro-usa-refurbished_4e565d37-b202-42a5-ace5-71260bdb2daa.jpg?v=1798449357"
+  },
+  {
+   "title": "iPhone 13 Pro Refurbished",
+   "handle": "iphone-13-pro-japan-refurbished",
+   "price": 41990,
+   "mrp": 0,
+   "stock": 40,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/iphone-13-pro-japan-refurbished_ffe457f5-7766-4507-bf31-3f969964ecbf.jpg?v=1798449338"
+  },
+  {
+   "title": "iPhone 13 Japan A+ Refurbished",
+   "handle": "iphone-13-japan-a-refurbished",
+   "price": 0,
    "mrp": 0,
    "stock": 0,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/travelman-trolley-bag-maroon-wavy.jpg?v=1797010082"
+   "img": ""
   },
   {
-   "title": "ARISTONITE Trolley Bag - Orange",
-   "handle": "aristonite-trolley-bag-set-of-3",
-   "price": 1690,
+   "title": "iPhone 12 Refurbished",
+   "handle": "iphone-12-japan-refurbished",
+   "price": 23900,
    "mrp": 0,
-   "stock": 4,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/aristonite-trolley-bag.jpg?v=1797010049"
+   "stock": 10,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/iphone-12-japan-refurbished_9e828214-2c0d-4fce-b113-ab22fcb76b4c.jpg?v=1798449334"
   },
   {
-   "title": "Flymate Trolley Bag 20 Inch",
-   "handle": "flymate-trolley-bag-20-inch",
-   "price": 1590,
+   "title": "iPhone 17 Pro Max",
+   "handle": "iphone-17-pro-max-indian",
+   "price": 119500,
    "mrp": 0,
-   "stock": 3,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/flymate-20.jpg?v=1797010838"
+   "stock": 40,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/iphone-17-pro-max-indian_1cdbfd17-a7aa-4d62-9599-f028da5957ce.jpg?v=1798449336"
+  },
+  {
+   "title": "iPhone 17 Pro",
+   "handle": "iphone-17-pro-indian",
+   "price": 114500,
+   "mrp": 0,
+   "stock": 70,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/iphone-17-pro-indian_d35b6620-6430-4a81-b8fb-c8403481a8c9.jpg?v=1798449331"
+  },
+  {
+   "title": "iPhone 16 Pro",
+   "handle": "iphone-16-pro-white-box-non-active-fresh",
+   "price": 95499,
+   "mrp": 0,
+   "stock": 20,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/iphone-16-pro-white-box-non-active-fresh_071a8a1d-02b4-45a8-bac7-ad516c1e6dae.jpg?v=1798449333"
+  },
+  {
+   "title": "iPhone Air",
+   "handle": "iphone-air-activated",
+   "price": 88500,
+   "mrp": 0,
+   "stock": 20,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/iphone-air-activated.jpg?v=1798449335"
+  },
+  {
+   "title": "iPhone 17",
+   "handle": "iphone-17-fresh",
+   "price": 82500,
+   "mrp": 0,
+   "stock": 40,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/iphone-17-fresh_2225f06b-2033-4dde-8703-66c30e040d24.jpg?v=1798449269"
+  },
+  {
+   "title": "iPhone 16",
+   "handle": "iphone-16-fresh",
+   "price": 69900,
+   "mrp": 0,
+   "stock": 30,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/iphone-16-fresh_00d15d02-cdf9-4422-ae28-ecf3ea8c4e65.jpg?v=1798449265"
+  },
+  {
+   "title": "iPhone 15",
+   "handle": "iphone-15-fresh",
+   "price": 60500,
+   "mrp": 0,
+   "stock": 50,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/iphone-15-fresh_919f787b-da8d-42b5-b716-2916c5865f58.jpg?v=1798449260"
+  },
+  {
+   "title": "Itel A100 Pro",
+   "handle": "itel-a100-pro",
+   "price": 9650,
+   "mrp": 0,
+   "stock": 20,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/itel-a100-pro_6e6e3f20-1b8e-44a2-8f70-ea4309e5f500.jpg?v=1798449688"
+  },
+  {
+   "title": "Itel A100",
+   "handle": "itel-a100",
+   "price": 8650,
+   "mrp": 0,
+   "stock": 10,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/itel-a100_558ff1fd-09ff-4ffe-aea6-d767892d66fb.jpg?v=1798449691"
+  },
+  {
+   "title": "Itel Aqua 6133",
+   "handle": "itel-aqua-6133-new",
+   "price": 2280,
+   "mrp": 0,
+   "stock": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/itel-aqua-6133-new_4f604ef1-ff80-456a-a4b9-3d3911281dab.jpg?v=1798449657"
+  },
+  {
+   "title": "Itel P451",
+   "handle": "itel-p451-new",
+   "price": 2090,
+   "mrp": 0,
+   "stock": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/itel-p451-new_7a3208fc-867f-41df-91d4-696d616e0c02.jpg?v=1798449647"
+  },
+  {
+   "title": "Itel P450",
+   "handle": "itel-p450-new",
+   "price": 2090,
+   "mrp": 0,
+   "stock": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/itel-p450-new_5f75158f-b783-4816-bcbf-37712ac8227c.jpg?v=1798449654"
+  },
+  {
+   "title": "Itel 5608",
+   "handle": "itel-5608-new",
+   "price": 1880,
+   "mrp": 0,
+   "stock": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/itel-5608-new_0b048732-641f-47a4-8e8f-91f862bcef7d.jpg?v=1798449652"
+  },
+  {
+   "title": "Itel 5027",
+   "handle": "itel-5027-new",
+   "price": 1870,
+   "mrp": 0,
+   "stock": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/itel-5027-new_a02befa5-421a-49b5-b9ab-66dca6915c83.jpg?v=1798449639"
+  },
+  {
+   "title": "Itel 5262",
+   "handle": "itel-5262-new",
+   "price": 2050,
+   "mrp": 0,
+   "stock": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/itel-5262-new_09c744c4-a17d-4623-8dbe-955704f51d43.jpg?v=1798449643"
+  },
+  {
+   "title": "Itel 5608 Neo",
+   "handle": "itel-5608-neo-new",
+   "price": 1880,
+   "mrp": 0,
+   "stock": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/itel-5608-neo-new_626fb8e0-d14b-4b1f-9b6d-6e95f2e7a779.jpg?v=1798449640"
+  },
+  {
+   "title": "Itel King Signal",
+   "handle": "itel-king-signal-new",
+   "price": 1850,
+   "mrp": 0,
+   "stock": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/itel-king-signal-new_c068931b-b893-4b44-ace6-7a5fea9d2ea5.jpg?v=1798449642"
+  },
+  {
+   "title": "Itel Ace 3 Power",
+   "handle": "itel-ace-3-power",
+   "price": 1840,
+   "mrp": 0,
+   "stock": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/itel-ace-3-power_f215eba3-cfc0-4587-b4ba-8fb76304c817.jpg?v=1798449627"
+  },
+  {
+   "title": "Itel 2181",
+   "handle": "itel-2181-new",
+   "price": 1650,
+   "mrp": 0,
+   "stock": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/itel-2181-new_54ea1e67-e390-40e0-9675-dc18cfbca561.jpg?v=1798449620"
+  },
+  {
+   "title": "Itel 2165C",
+   "handle": "itel-2165c-new",
+   "price": 1630,
+   "mrp": 0,
+   "stock": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/itel-2165c-new_aa468947-9eed-4ad6-8531-ee0d30fb2b7e.jpg?v=1798449624"
+  },
+  {
+   "title": "Itel Heera C",
+   "handle": "itel-heera-c-new",
+   "price": 1620,
+   "mrp": 0,
+   "stock": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/itel-heera-c-new_12114d60-080c-4f7b-9ca8-33d3f731b62c.jpg?v=1798449612"
+  },
+  {
+   "title": "Itel A3 Shine",
+   "handle": "itel-a3-shine",
+   "price": 1580,
+   "mrp": 0,
+   "stock": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/itel-a3-shine_fdcf189f-e185-49ec-b723-e34361dbaa01.jpg?v=1798449616"
+  },
+  {
+   "title": "Itel Ace 2 Smart",
+   "handle": "itel-ace-2-smart",
+   "price": 1520,
+   "mrp": 0,
+   "stock": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/itel-ace-2-smart_c407fe87-cb9a-43af-83da-6157c0833e52.jpg?v=1798449625"
+  },
+  {
+   "title": "Tecno Pova Curve 2",
+   "handle": "tecno-pova-curve-2",
+   "price": 25190,
+   "mrp": 0,
+   "stock": 20,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/tecno-pova-curve-2_92b9ac8a-3c62-4567-986b-654649fbe52a.jpg?v=1798449636"
+  },
+  {
+   "title": "Tecno G03 4G",
+   "handle": "tecno-g03-4g",
+   "price": 10690,
+   "mrp": 0,
+   "stock": 10,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/tecno-g03-4g_b6c759ee-59c1-4be8-899a-a685717566ea.jpg?v=1798449608"
+  },
+  {
+   "title": "Realme Narzo 100 Lite 5G",
+   "handle": "realme-narzo-100-lite-5g",
+   "price": 16350,
+   "mrp": 0,
+   "stock": 30,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/realme-narzo-100-lite-5g_bb0cb814-3426-4b39-af84-70d1bddebac8.jpg?v=1798449601"
+  },
+  {
+   "title": "Realme Narzo 100X",
+   "handle": "realme-narzo-100x",
+   "price": 19450,
+   "mrp": 0,
+   "stock": 20,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/realme-narzo-100x_3d013427-34b0-4b03-ae06-d25146f111b9.jpg?v=1798449598"
+  },
+  {
+   "title": "Poco C85X 5G",
+   "handle": "poco-c85x-5g",
+   "price": 14150,
+   "mrp": 0,
+   "stock": 20,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/poco-c85x-5g_28914276-a67c-4151-a0e8-e0baa7b93d6d.jpg?v=1798449585"
+  },
+  {
+   "title": "Poco C85 5G",
+   "handle": "poco-c85-5g",
+   "price": 16600,
+   "mrp": 0,
+   "stock": 10,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/poco-c85-5g_17187f2f-8b60-4cf6-91cc-3cf6e82f1c11.jpg?v=1798449588"
+  },
+  {
+   "title": "Poco C81X 4G",
+   "handle": "poco-c81x-4g",
+   "price": 10950,
+   "mrp": 0,
+   "stock": 10,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/poco-c81x-4g_d22e3fa8-1147-4dea-aea0-895004577659.jpg?v=1798449602"
+  },
+  {
+   "title": "Realme 16",
+   "handle": "realme-16",
+   "price": 30200,
+   "mrp": 0,
+   "stock": 20,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/realme-16_b126aca1-9a09-4170-9417-2be56d740040.jpg?v=1798449586"
+  },
+  {
+   "title": "Realme 16T",
+   "handle": "realme-16t",
+   "price": 25600,
+   "mrp": 0,
+   "stock": 20,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/realme-16t_1317255d-96f7-4f67-877a-eed09da7c8e4.jpg?v=1798449577"
+  },
+  {
+   "title": "Realme P4R",
+   "handle": "realme-p4r",
+   "price": 18200,
+   "mrp": 0,
+   "stock": 30,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/realme-p4r_0f56e86c-9ea9-4090-9c2e-4afc601a01e3.jpg?v=1798449589"
+  },
+  {
+   "title": "Redmi Note 17",
+   "handle": "redmi-note-17",
+   "price": 25200,
+   "mrp": 0,
+   "stock": 20,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/redmi-note-17_e61527c1-1dc0-44ea-ade5-cac4631ee04e.jpg?v=1798449575"
+  },
+  {
+   "title": "Redmi A4",
+   "handle": "redmi-a4",
+   "price": 18600,
+   "mrp": 0,
+   "stock": 10,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/redmi-a4_8325ecd8-6215-401a-a509-59be262c9406.jpg?v=1798449594"
+  },
+  {
+   "title": "Redmi A7 Pro 5G",
+   "handle": "redmi-a7-pro-5g",
+   "price": 14690,
+   "mrp": 0,
+   "stock": 20,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/redmi-a7-pro-5g_742d48f2-8803-4603-9923-c18b361f69a8.jpg?v=1798449572"
+  },
+  {
+   "title": "Redmi A7 Pro 4G",
+   "handle": "redmi-a7-pro-4g",
+   "price": 12900,
+   "mrp": 0,
+   "stock": 10,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/redmi-a7-pro-4g_39030bce-eb5a-4d35-9c50-6dfee9318094.jpg?v=1798449564"
+  },
+  {
+   "title": "OnePlus CE6 5G",
+   "handle": "oneplus-ce6-5g",
+   "price": 35190,
+   "mrp": 0,
+   "stock": 20,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/oneplus-ce6-5g_0d69442e-4e1c-4ae2-b89e-76e04f8afc79.jpg?v=1798449562"
+  },
+  {
+   "title": "OnePlus CE6 Lite 5G",
+   "handle": "oneplus-ce6-lite-5g",
+   "price": 27390,
+   "mrp": 0,
+   "stock": 20,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/oneplus-ce6-lite-5g_7708f908-4e6b-4fde-9fb3-3d2e1c672700.jpg?v=1798449565"
+  },
+  {
+   "title": "OnePlus N6",
+   "handle": "oneplus-n6",
+   "price": 22490,
+   "mrp": 0,
+   "stock": 20,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/oneplus-n6_7234e029-553e-4c56-9b0f-c9859b291eb9.jpg?v=1798449532"
+  },
+  {
+   "title": "AI+ Nova 2 Pro",
+   "handle": "ai-nova-2-pro",
+   "price": 15900,
+   "mrp": 0,
+   "stock": 20,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/ai-nova-2-pro_893859d3-d0d2-40d0-ab98-16659afc3f5f.jpg?v=1798449525"
+  },
+  {
+   "title": "AI+ Nova 2 Neo",
+   "handle": "ai-nova-2-neo",
+   "price": 14200,
+   "mrp": 0,
+   "stock": 20,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/ai-nova-2-neo_9675c7d1-6ad1-4c44-9041-a03c1beb905c.jpg?v=1798449520"
+  },
+  {
+   "title": "AI+ Nova 5G",
+   "handle": "ai-nova-5g",
+   "price": 17100,
+   "mrp": 0,
+   "stock": 10,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/ai-nova-5g_ebc8171c-67de-4615-b295-76f2baac3382.jpg?v=1798449519"
   }
  ]
 }
