@@ -1,16 +1,48 @@
 {
  "date": "2026-12-28",
- "updated": "28 Dec, 04:11 PM",
- "updatedTs": 1798454476,
- "ordersToday": 0,
- "saleToday": 0,
+ "updated": "28 Dec, 10:11 PM",
+ "updatedTs": 1798476075,
+ "ordersToday": 1,
+ "saleToday": 1000,
  "ordersYesterday": 1,
  "saleYesterday": 99,
- "productsActive": 3541,
+ "productsActive": 3545,
  "productsDraft": 515,
- "toShip": 6,
+ "toShip": 7,
  "videos": 88,
  "products": [
+  {
+   "title": "Inflatable Bed Single Size 198x100x40cm",
+   "handle": "inflatable-bed-single-size",
+   "price": 2350,
+   "mrp": 0,
+   "stock": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/inflatable-bed-single-size_a22e6c86-8df7-473b-ad82-d7bc2a5db7a4.jpg?v=1798466196"
+  },
+  {
+   "title": "Car Inflatable Bed",
+   "handle": "car-inflatable-bed",
+   "price": 1150,
+   "mrp": 0,
+   "stock": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/car-inflatable-bed.jpg?v=1798465694"
+  },
+  {
+   "title": "Folding Electric Kettle 600ML",
+   "handle": "folding-electric-kettle-600ml",
+   "price": 490,
+   "mrp": 0,
+   "stock": 50,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/folding-electric-kettle-600ml.jpg?v=1798465531"
+  },
+  {
+   "title": "Helmet Light Keychain",
+   "handle": "helmet-light-keychain",
+   "price": 100,
+   "mrp": 0,
+   "stock": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/helmet-light-keychain.jpg?v=1798465455"
+  },
   {
    "title": "iPhone 18 Pro Max",
    "handle": "iphone-18-pro-max-indian",
@@ -121,7 +153,7 @@
    "price": 16200,
    "mrp": 0,
    "stock": 10,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/ai-nova-tab-sim-5g.jpg?v=1798449748"
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/ai-nova-tab-final.jpg?v=1798454952"
   },
   {
    "title": "AI+ Nova Ultra 5G",
@@ -473,7 +505,7 @@
    "price": 1620,
    "mrp": 0,
    "stock": 0,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/itel-heera-c-new_12114d60-080c-4f7b-9ca8-33d3f731b62c.jpg?v=1798449612"
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/itel-heera-c-final.jpg?v=1798455136"
   },
   {
    "title": "Itel A3 Shine",
@@ -618,38 +650,6 @@
    "mrp": 0,
    "stock": 20,
    "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/oneplus-ce6-lite-5g_7708f908-4e6b-4fde-9fb3-3d2e1c672700.jpg?v=1798449565"
-  },
-  {
-   "title": "OnePlus N6",
-   "handle": "oneplus-n6",
-   "price": 22490,
-   "mrp": 0,
-   "stock": 20,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/oneplus-n6_7234e029-553e-4c56-9b0f-c9859b291eb9.jpg?v=1798449532"
-  },
-  {
-   "title": "AI+ Nova 2 Pro",
-   "handle": "ai-nova-2-pro",
-   "price": 15900,
-   "mrp": 0,
-   "stock": 20,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/ai-nova-2-pro_893859d3-d0d2-40d0-ab98-16659afc3f5f.jpg?v=1798449525"
-  },
-  {
-   "title": "AI+ Nova 2 Neo",
-   "handle": "ai-nova-2-neo",
-   "price": 14200,
-   "mrp": 0,
-   "stock": 20,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/ai-nova-2-neo_9675c7d1-6ad1-4c44-9041-a03c1beb905c.jpg?v=1798449520"
-  },
-  {
-   "title": "AI+ Nova 5G",
-   "handle": "ai-nova-5g",
-   "price": 17100,
-   "mrp": 0,
-   "stock": 10,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/ai-nova-5g_ebc8171c-67de-4615-b295-76f2baac3382.jpg?v=1798449519"
   }
  ]
 }
