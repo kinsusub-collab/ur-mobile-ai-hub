@@ -1,16 +1,56 @@
 {
  "date": "2026-12-29",
- "updated": "29 Dec, 10:11 AM",
- "updatedTs": 1798519279,
- "ordersToday": 0,
- "saleToday": 0,
+ "updated": "29 Dec, 04:11 PM",
+ "updatedTs": 1798540877,
+ "ordersToday": 1,
+ "saleToday": 439,
  "ordersYesterday": 1,
  "saleYesterday": 1000,
- "productsActive": 3545,
- "productsDraft": 515,
- "toShip": 7,
+ "productsActive": 3543,
+ "productsDraft": 523,
+ "toShip": 8,
  "videos": 88,
  "products": [
+  {
+   "title": "Villaon F30 5G",
+   "handle": "villaon-f30-5g",
+   "price": 13290,
+   "mrp": 0,
+   "stock": 10,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/villaon-f30-5g.jpg?v=1798534576"
+  },
+  {
+   "title": "Infinix Smart 20",
+   "handle": "infinix-smart-20",
+   "price": 11190,
+   "mrp": 0,
+   "stock": 20,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/infinix-smart-20.jpg?v=1798534563"
+  },
+  {
+   "title": "Hobbs X18 Pro Max",
+   "handle": "hobbs-x18-pro-max",
+   "price": 7099,
+   "mrp": 0,
+   "stock": 20,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/hobbs-x18-pro-max.jpg?v=1798534554"
+  },
+  {
+   "title": "Tecno Go 2",
+   "handle": "tecno-go-2",
+   "price": 10600,
+   "mrp": 0,
+   "stock": 10,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/tecno-go-2.jpg?v=1798534547"
+  },
+  {
+   "title": "Motorola Gmaxx",
+   "handle": "motorola-gmaxx",
+   "price": 22190,
+   "mrp": 0,
+   "stock": 10,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/motorola-gmaxx_d213396d-e30d-411f-b2ff-359857174dc1.jpg?v=1798534535"
+  },
   {
    "title": "Inflatable Bed Single Size 198x100x40cm",
    "handle": "inflatable-bed-single-size",
@@ -145,7 +185,7 @@
    "price": 33600,
    "mrp": 0,
    "stock": 20,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/nothing-phone-4b_4e0821d0-e2d6-4da3-b5d8-edcb48fc51c9.jpg?v=1798449745"
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/nothing-phone-4b-white.jpg?v=1798534589"
   },
   {
    "title": "AI+ Nova Tab SIM 5G",
@@ -610,46 +650,6 @@
    "mrp": 0,
    "stock": 20,
    "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/redmi-note-17_e61527c1-1dc0-44ea-ade5-cac4631ee04e.jpg?v=1798449575"
-  },
-  {
-   "title": "Redmi A4",
-   "handle": "redmi-a4",
-   "price": 18600,
-   "mrp": 0,
-   "stock": 10,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/redmi-a4_8325ecd8-6215-401a-a509-59be262c9406.jpg?v=1798449594"
-  },
-  {
-   "title": "Redmi A7 Pro 5G",
-   "handle": "redmi-a7-pro-5g",
-   "price": 14690,
-   "mrp": 0,
-   "stock": 20,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/redmi-a7-pro-5g_742d48f2-8803-4603-9923-c18b361f69a8.jpg?v=1798449572"
-  },
-  {
-   "title": "Redmi A7 Pro 4G",
-   "handle": "redmi-a7-pro-4g",
-   "price": 12900,
-   "mrp": 0,
-   "stock": 10,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/redmi-a7-pro-4g_39030bce-eb5a-4d35-9c50-6dfee9318094.jpg?v=1798449564"
-  },
-  {
-   "title": "OnePlus CE6 5G",
-   "handle": "oneplus-ce6-5g",
-   "price": 35190,
-   "mrp": 0,
-   "stock": 20,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/oneplus-ce6-5g_0d69442e-4e1c-4ae2-b89e-76e04f8afc79.jpg?v=1798449562"
-  },
-  {
-   "title": "OnePlus CE6 Lite 5G",
-   "handle": "oneplus-ce6-lite-5g",
-   "price": 27390,
-   "mrp": 0,
-   "stock": 20,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/oneplus-ce6-lite-5g_7708f908-4e6b-4fde-9fb3-3d2e1c672700.jpg?v=1798449565"
   }
  ]
 }
