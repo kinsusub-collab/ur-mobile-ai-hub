@@ -1,14 +1,14 @@
 {
  "date": "2026-12-30",
- "updated": "30 Dec, 04:11 PM",
- "updatedTs": 1798627283,
+ "updated": "30 Dec, 10:11 PM",
+ "updatedTs": 1798648878,
  "ordersToday": 2,
  "saleToday": 518,
  "ordersYesterday": 1,
  "saleYesterday": 439,
- "productsActive": 3542,
- "productsDraft": 526,
- "toShip": 9,
+ "productsActive": 3534,
+ "productsDraft": 534,
+ "toShip": 8,
  "videos": 88,
  "products": [
   {
@@ -74,14 +74,6 @@
    "mrp": 0,
    "stock": 0,
    "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/inflatable-bed-single-size_a22e6c86-8df7-473b-ad82-d7bc2a5db7a4.jpg?v=1798466196"
-  },
-  {
-   "title": "Car Inflatable Bed",
-   "handle": "car-inflatable-bed",
-   "price": 1150,
-   "mrp": 0,
-   "stock": 0,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/car-inflatable-bed.jpg?v=1798465694"
   },
   {
    "title": "Folding Electric Kettle 600ML",
@@ -650,6 +642,14 @@
    "mrp": 0,
    "stock": 20,
    "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/realme-16t_1317255d-96f7-4f67-877a-eed09da7c8e4.jpg?v=1798449577"
+  },
+  {
+   "title": "Realme P4R",
+   "handle": "realme-p4r",
+   "price": 18200,
+   "mrp": 0,
+   "stock": 30,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/realme-p4r_0f56e86c-9ea9-4090-9c2e-4afc601a01e3.jpg?v=1798449589"
   }
  ]
 }
