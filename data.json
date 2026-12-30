@@ -1,16 +1,32 @@
 {
  "date": "2026-12-30",
- "updated": "30 Dec, 10:11 AM",
- "updatedTs": 1798605677,
- "ordersToday": 1,
- "saleToday": 419,
+ "updated": "30 Dec, 04:11 PM",
+ "updatedTs": 1798627283,
+ "ordersToday": 2,
+ "saleToday": 518,
  "ordersYesterday": 1,
  "saleYesterday": 439,
- "productsActive": 3541,
- "productsDraft": 525,
+ "productsActive": 3542,
+ "productsDraft": 526,
  "toShip": 9,
  "videos": 88,
  "products": [
+  {
+   "title": "Hobbs X-27 Ultra",
+   "handle": "hobbs-x-27-ultra",
+   "price": 7699,
+   "mrp": 0,
+   "stock": 10,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/hobbs-x-27-ultra.jpg?v=1798614586"
+  },
+  {
+   "title": "Hobbs H-25 Ultra",
+   "handle": "hobbs-h-25-ultra",
+   "price": 7299,
+   "mrp": 0,
+   "stock": 10,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/hobbs-h-25-ultra.jpg?v=1798614565"
+  },
   {
    "title": "Villaon F30 5G",
    "handle": "villaon-f30-5g",
@@ -634,22 +650,6 @@
    "mrp": 0,
    "stock": 20,
    "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/realme-16t_1317255d-96f7-4f67-877a-eed09da7c8e4.jpg?v=1798449577"
-  },
-  {
-   "title": "Realme P4R",
-   "handle": "realme-p4r",
-   "price": 18200,
-   "mrp": 0,
-   "stock": 30,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/realme-p4r_0f56e86c-9ea9-4090-9c2e-4afc601a01e3.jpg?v=1798449589"
-  },
-  {
-   "title": "Redmi Note 17",
-   "handle": "redmi-note-17",
-   "price": 25200,
-   "mrp": 0,
-   "stock": 20,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/redmi-note-17_e61527c1-1dc0-44ea-ade5-cac4631ee04e.jpg?v=1798449575"
   }
  ]
 }
