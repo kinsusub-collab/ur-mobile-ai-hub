@@ -1,16 +1,56 @@
 {
  "date": "2027-01-02",
- "updated": "02 Jan, 04:11 PM",
- "updatedTs": 1798886476,
+ "updated": "02 Jan, 10:11 PM",
+ "updatedTs": 1798908080,
  "ordersToday": 2,
  "saleToday": 448,
  "ordersYesterday": 0,
  "saleYesterday": 0,
- "productsActive": 3530,
+ "productsActive": 3535,
  "productsDraft": 540,
  "toShip": 6,
  "videos": 88,
  "products": [
+  {
+   "title": "TCL 55 Inch 4K Smart LED Google TV (55P6L)",
+   "handle": "tcl-55-inch-4k-smart-led-google-tv-55p6l",
+   "price": 30499,
+   "mrp": 0,
+   "stock": 10,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/tcl55.jpg?v=1798891544"
+  },
+  {
+   "title": "Samsung 43 Inch Full HD Smart LED TV (UA43F5550FUXXL)",
+   "handle": "samsung-43-inch-full-hd-smart-led-tv-ua43f5550fuxxl",
+   "price": 24499,
+   "mrp": 0,
+   "stock": 10,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/samsung43.jpg?v=1798891535"
+  },
+  {
+   "title": "Xiaomi Smart 4K TV F 43 Fire TV (L43MB-FIN)",
+   "handle": "xiaomi-smart-4k-tv-f-43-fire-tv-l43mb-fin",
+   "price": 22300,
+   "mrp": 0,
+   "stock": 10,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/fire43.jpg?v=1798891527"
+  },
+  {
+   "title": "Xiaomi Smart TV F 32 Fire TV (L32MB-FIN)",
+   "handle": "xiaomi-smart-tv-f-32-fire-tv-l32mb-fin",
+   "price": 12300,
+   "mrp": 0,
+   "stock": 10,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/fire32.jpg?v=1798891519"
+  },
+  {
+   "title": "Vivo X500",
+   "handle": "vivo-x500",
+   "price": 80690,
+   "mrp": 0,
+   "stock": 10,
+   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/vivo-x500-reference.jpg?v=1798890575"
+  },
   {
    "title": "Hobbs X-1 Dual",
    "handle": "hobbs-x-1-dual",
@@ -110,7 +150,7 @@
   {
    "title": "iPhone 18 Pro Max",
    "handle": "iphone-18-pro-max-indian",
-   "price": 146500,
+   "price": 146900,
    "mrp": 0,
    "stock": 80,
    "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/iphone-18-pro-max-indian.jpg?v=1798449369"
@@ -126,7 +166,7 @@
   {
    "title": "OnePlus Pad Lite",
    "handle": "oneplus-pad-lite-wifi",
-   "price": 21699,
+   "price": 21499,
    "mrp": 0,
    "stock": 10,
    "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/oneplus-pad-lite-final.jpg?v=1798451271"
@@ -134,7 +174,7 @@
   {
    "title": "Samsung Galaxy Tab A11 Plus 5G",
    "handle": "samsung-galaxy-tab-a11-plus-5g-wifi",
-   "price": 22600,
+   "price": 22400,
    "mrp": 0,
    "stock": 20,
    "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/samsung-galaxy-tab-a11-plus-5g-wifi.jpg?v=1798449775"
@@ -142,7 +182,7 @@
   {
    "title": "Samsung Galaxy Tab A9 4G SIM",
    "handle": "samsung-galaxy-tab-a9-4g-sim",
-   "price": 17200,
+   "price": 17000,
    "mrp": 0,
    "stock": 10,
    "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/samsung-galaxy-tab-a9-4g-sim_e0ec3c3b-f67d-4875-bdd3-bd54ffaab9e5.jpg?v=1798449776"
@@ -150,7 +190,7 @@
   {
    "title": "Itel Ace 4 Shine",
    "handle": "itel-ace-4-shine",
-   "price": 1650,
+   "price": 1250,
    "mrp": 0,
    "stock": 0,
    "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/itel-ace-4-shine_9035a908-077c-4182-af97-7801479f7ed3.jpg?v=1798449772"
@@ -174,7 +214,7 @@
   {
    "title": "Redmi 17C",
    "handle": "redmi-17c",
-   "price": 19550,
+   "price": 18450,
    "mrp": 0,
    "stock": 20,
    "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/redmi-17c_ac86adf4-049d-4e32-bdde-f1770e98fa28.jpg?v=1798449759"
@@ -198,7 +238,7 @@
   {
    "title": "OnePlus N6x",
    "handle": "oneplus-n6x",
-   "price": 17690,
+   "price": 17490,
    "mrp": 0,
    "stock": 20,
    "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/oneplus-n6x_9dac0dbe-de4a-4346-9300-547b50cc669d.jpg?v=1798449765"
@@ -214,7 +254,7 @@
   {
    "title": "AI+ Nova Tab SIM 5G",
    "handle": "ai-nova-tab-sim-5g",
-   "price": 16200,
+   "price": 16000,
    "mrp": 0,
    "stock": 10,
    "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/ai-nova-tab-final.jpg?v=1798454952"
@@ -230,7 +270,7 @@
   {
    "title": "AI+ Pulse 2 FE",
    "handle": "ai-pulse-2-fe",
-   "price": 9890,
+   "price": 9690,
    "mrp": 0,
    "stock": 10,
    "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/ai-pulse-2-fe_989425be-a67d-4296-a4e8-97f9944db284.jpg?v=1798449757"
@@ -238,7 +278,7 @@
   {
    "title": "Samsung Galaxy Z Fold 8 Activated",
    "handle": "samsung-galaxy-z-fold-8-activated",
-   "price": 140199,
+   "price": 142199,
    "mrp": 0,
    "stock": 10,
    "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/samsung-galaxy-z-fold-8-activated_4f54cc35-9da9-4aa0-9b35-8cfdf5994106.jpg?v=1798449741"
@@ -246,7 +286,7 @@
   {
    "title": "Samsung Galaxy Z Fold 7",
    "handle": "samsung-galaxy-z-fold-7",
-   "price": 129200,
+   "price": 127200,
    "mrp": 0,
    "stock": 10,
    "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/samsung-galaxy-z-fold-7_704a1e2c-25dc-4c9f-b109-3f1b1c47fbe1.jpg?v=1798449728"
@@ -320,7 +360,7 @@
    "handle": "oppo-f35",
    "price": 29190,
    "mrp": 0,
-   "stock": 30,
+   "stock": 40,
    "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/oppo-f35_2d1416e2-565f-4ebf-b1a1-f25bf16730b3.jpg?v=1798449710"
   },
   {
@@ -334,17 +374,17 @@
   {
    "title": "Vivo V80",
    "handle": "vivo-v80",
-   "price": 47200,
+   "price": 46200,
    "mrp": 0,
    "stock": 70,
    "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/vivo-v80_cfbd39b8-f74c-4375-9012-aa77188eed4a.jpg?v=1798449707"
   },
   {
-   "title": "Vivo V80 FE Activated",
+   "title": "Vivo V80 FE",
    "handle": "vivo-v80-fe-activated",
-   "price": 40690,
+   "price": 40190,
    "mrp": 0,
-   "stock": 20,
+   "stock": 40,
    "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/vivo-v80-fe-activated_5fb83fe0-5af7-4ab5-aee5-dce892418b0d.jpg?v=1798449700"
   },
   {
@@ -408,7 +448,7 @@
    "handle": "iphone-17-pro-max-indian",
    "price": 119500,
    "mrp": 0,
-   "stock": 50,
+   "stock": 70,
    "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/iphone-17-pro-max-indian_1cdbfd17-a7aa-4d62-9599-f028da5957ce.jpg?v=1798449336"
   },
   {
@@ -446,7 +486,7 @@
   {
    "title": "iPhone 16",
    "handle": "iphone-16-fresh",
-   "price": 69900,
+   "price": 69500,
    "mrp": 0,
    "stock": 30,
    "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/iphone-16-fresh_00d15d02-cdf9-4422-ae28-ecf3ea8c4e65.jpg?v=1798449265"
@@ -478,7 +518,7 @@
   {
    "title": "Itel Aqua 6133",
    "handle": "itel-aqua-6133-new",
-   "price": 2280,
+   "price": 1880,
    "mrp": 0,
    "stock": 0,
    "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/itel-aqua-6133-new_4f604ef1-ff80-456a-a4b9-3d3911281dab.jpg?v=1798449657"
@@ -486,7 +526,7 @@
   {
    "title": "Itel P451",
    "handle": "itel-p451-new",
-   "price": 2090,
+   "price": 1690,
    "mrp": 0,
    "stock": 0,
    "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/itel-p451-new_7a3208fc-867f-41df-91d4-696d616e0c02.jpg?v=1798449647"
@@ -494,7 +534,7 @@
   {
    "title": "Itel P450",
    "handle": "itel-p450-new",
-   "price": 2090,
+   "price": 1690,
    "mrp": 0,
    "stock": 0,
    "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/itel-p450-new_5f75158f-b783-4816-bcbf-37712ac8227c.jpg?v=1798449654"
@@ -502,7 +542,7 @@
   {
    "title": "Itel 5608",
    "handle": "itel-5608-new",
-   "price": 1880,
+   "price": 1480,
    "mrp": 0,
    "stock": 0,
    "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/itel-5608-new_0b048732-641f-47a4-8e8f-91f862bcef7d.jpg?v=1798449652"
@@ -510,7 +550,7 @@
   {
    "title": "Itel 5027",
    "handle": "itel-5027-new",
-   "price": 1870,
+   "price": 1470,
    "mrp": 0,
    "stock": 0,
    "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/itel-5027-new_a02befa5-421a-49b5-b9ab-66dca6915c83.jpg?v=1798449639"
@@ -518,7 +558,7 @@
   {
    "title": "Itel 5262",
    "handle": "itel-5262-new",
-   "price": 2050,
+   "price": 1650,
    "mrp": 0,
    "stock": 0,
    "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/itel-5262-new_09c744c4-a17d-4623-8dbe-955704f51d43.jpg?v=1798449643"
@@ -526,7 +566,7 @@
   {
    "title": "Itel 5608 Neo",
    "handle": "itel-5608-neo-new",
-   "price": 1880,
+   "price": 1480,
    "mrp": 0,
    "stock": 0,
    "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/itel-5608-neo-new_626fb8e0-d14b-4b1f-9b6d-6e95f2e7a779.jpg?v=1798449640"
@@ -534,7 +574,7 @@
   {
    "title": "Itel King Signal",
    "handle": "itel-king-signal-new",
-   "price": 1850,
+   "price": 1450,
    "mrp": 0,
    "stock": 0,
    "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/itel-king-signal-new_c068931b-b893-4b44-ace6-7a5fea9d2ea5.jpg?v=1798449642"
@@ -542,7 +582,7 @@
   {
    "title": "Itel Ace 3 Power",
    "handle": "itel-ace-3-power",
-   "price": 1840,
+   "price": 1440,
    "mrp": 0,
    "stock": 0,
    "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/itel-ace-3-power_f215eba3-cfc0-4587-b4ba-8fb76304c817.jpg?v=1798449627"
@@ -550,7 +590,7 @@
   {
    "title": "Itel 2181",
    "handle": "itel-2181-new",
-   "price": 1650,
+   "price": 1250,
    "mrp": 0,
    "stock": 0,
    "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/itel-2181-new_54ea1e67-e390-40e0-9675-dc18cfbca561.jpg?v=1798449620"
@@ -558,7 +598,7 @@
   {
    "title": "Itel 2165C",
    "handle": "itel-2165c-new",
-   "price": 1630,
+   "price": 1230,
    "mrp": 0,
    "stock": 0,
    "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/itel-2165c-new_aa468947-9eed-4ad6-8531-ee0d30fb2b7e.jpg?v=1798449624"
@@ -566,7 +606,7 @@
   {
    "title": "Itel Heera C",
    "handle": "itel-heera-c-new",
-   "price": 1620,
+   "price": 1220,
    "mrp": 0,
    "stock": 0,
    "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/itel-heera-c-final.jpg?v=1798455136"
@@ -574,7 +614,7 @@
   {
    "title": "Itel A3 Shine",
    "handle": "itel-a3-shine",
-   "price": 1580,
+   "price": 1180,
    "mrp": 0,
    "stock": 0,
    "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/itel-a3-shine_fdcf189f-e185-49ec-b723-e34361dbaa01.jpg?v=1798449616"
@@ -582,7 +622,7 @@
   {
    "title": "Itel Ace 2 Smart",
    "handle": "itel-ace-2-smart",
-   "price": 1520,
+   "price": 1120,
    "mrp": 0,
    "stock": 0,
    "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/itel-ace-2-smart_c407fe87-cb9a-43af-83da-6157c0833e52.jpg?v=1798449625"
@@ -610,46 +650,6 @@
    "mrp": 0,
    "stock": 30,
    "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/realme-narzo-100-lite-5g_bb0cb814-3426-4b39-af84-70d1bddebac8.jpg?v=1798449601"
-  },
-  {
-   "title": "Realme Narzo 100X",
-   "handle": "realme-narzo-100x",
-   "price": 19450,
-   "mrp": 0,
-   "stock": 20,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/realme-narzo-100x_3d013427-34b0-4b03-ae06-d25146f111b9.jpg?v=1798449598"
-  },
-  {
-   "title": "Poco C85X 5G",
-   "handle": "poco-c85x-5g",
-   "price": 14150,
-   "mrp": 0,
-   "stock": 20,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/poco-c85x-5g_28914276-a67c-4151-a0e8-e0baa7b93d6d.jpg?v=1798449585"
-  },
-  {
-   "title": "Poco C85 5G",
-   "handle": "poco-c85-5g",
-   "price": 16600,
-   "mrp": 0,
-   "stock": 10,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/poco-c85-5g_17187f2f-8b60-4cf6-91cc-3cf6e82f1c11.jpg?v=1798449588"
-  },
-  {
-   "title": "Poco C81X 4G",
-   "handle": "poco-c81x-4g",
-   "price": 10950,
-   "mrp": 0,
-   "stock": 10,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/poco-c81x-4g_d22e3fa8-1147-4dea-aea0-895004577659.jpg?v=1798449602"
-  },
-  {
-   "title": "Realme 16",
-   "handle": "realme-16",
-   "price": 30200,
-   "mrp": 0,
-   "stock": 20,
-   "img": "https://cdn.shopify.com/s/files/1/0712/3143/9042/files/realme-16_b126aca1-9a09-4170-9417-2be56d740040.jpg?v=1798449586"
   }
  ]
 }
